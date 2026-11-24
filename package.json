@@ -13,7 +13,7 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "15.5.28",
+    "next": "15.5.29",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "framer-motion": "^11.18.2"
@@ -30,6 +30,6 @@
     "wrangler": "^4.156.0"
   },
   "overrides": {
-    "next": "15.5.28"
+    "next": "15.5.29"
   }
 }
