@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Pallet Repair | Request Repairs Through Partner Suppliers',
-  description: 'Have damaged pallets worth fixing? Send a free, no-obligation request for pallet repair and we pass it to partner suppliers. Availability depends on partner suppliers.',
+  title: 'Pallet Repair | Request Repairs Nationwide',
+  description: 'Have damaged pallets worth fixing? Send a free, no-obligation request for pallet repair and we pass it to our team. Availability depends on current inventory and your location.',
   alternates: { canonical: '/services/repair/' },
 }
 

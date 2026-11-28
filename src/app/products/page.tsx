@@ -56,7 +56,7 @@ export default function ProductsPage() {
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-gray-800">Pallet Products</h1>
             <p className="text-xl text-gray-600 max-w-3xl">
               Wooden, plastic, metal, custom, and export pallets plus accessories, all available through partner
-              suppliers in our network. Requests come from across the US; availability depends on partner suppliers,
+              suppliers nationwide. Requests come from across the US; availability depends on our team,
               and pricing is by quote.
             </p>
           </motion.div>
@@ -69,7 +69,7 @@ export default function ProductsPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-6 text-gray-800">Request a Quote</h2>
             <p className="text-center text-gray-600 mb-8">
-              Tell us what you need. It is a free, no-obligation quote request, and a partner supplier follows up
+              Tell us what you need. It is a free, no-obligation quote request, and our team follows up
             </p>
             <ContactForm productType="Products Page Inquiry" />
           </div>
@@ -94,9 +94,9 @@ export default function ProductsPage() {
                   handling equipment, and what you spend over time.
                 </p>
                 <p>
-                  USA Pallet Solution is a referral service. We do not make or stock pallets. When you send a quote request,
-                  we pass it to partner suppliers in our network, and they quote and fulfil the order. What is available
-                  depends on the partner suppliers serving your location.
+                  USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
+                  we pass it to our team, and they quote and fulfil the order. What is available
+                  depends on our teams serving your location.
                 </p>
                 <p>
                   Requirements differ by load. Delicate electronics may need cushioning and moisture protection, while heavy
@@ -106,7 +106,7 @@ export default function ProductsPage() {
                 <p>
                   The guides on this page cover the main trade-offs so you can make an informed choice. The more detail you
                   include in your request, such as load weight, dimensions, and handling equipment, the easier it is for a
-                  partner supplier to suggest a suitable pallet.
+                  our team to suggest a suitable pallet.
                 </p>
               </div>
             </motion.div>
@@ -321,7 +321,7 @@ export default function ProductsPage() {
             <p className="text-gray-600 mb-12 text-lg leading-relaxed">
               Understanding load capacities is critical for safe and efficient pallet usage. Load capacity depends on multiple
               factors including material type, construction method, deck board thickness, stringer/block configuration, and how
-              the load is distributed. Ratings vary by design, so the comparisons below are general. Ask the partner supplier
+              the load is distributed. Ratings vary by design, so the comparisons below are general. Ask our team
               for the rating of the specific pallet quoted and confirm it before you load.
             </p>
 
@@ -516,19 +516,19 @@ export default function ProductsPage() {
             {[
               {
                 title: 'One Request',
-                description: 'Describe the pallets you need once, using the quote form. We pass your request to partner suppliers in our network, and a partner supplier follows up.',
+                description: 'Describe the pallets you need once, using the quote form. We pass your request to our team, and our team follows up.',
                 icon: '✓',
                 stats: 'One form'
               },
               {
                 title: 'Pricing by Quote',
-                description: 'Pallet pricing depends on size, grade, quantity, and location, so partner suppliers price each request individually. There are no list prices on this site.',
+                description: 'Pallet pricing depends on size, grade, quantity, and location, so our team price each request individually. There are no list prices on this site.',
                 icon: '💰',
                 stats: 'By quote'
               },
               {
                 title: 'Availability',
-                description: 'Requests come from across the US; availability depends on partner suppliers. Include your location and quantity so the request reaches a suitable supplier.',
+                description: 'Requests come from across the US; availability depends on our team. Include your location and quantity so the request reaches a suitable supplier.',
                 icon: '⚡',
                 stats: 'Varies by area'
               },
@@ -540,13 +540,13 @@ export default function ProductsPage() {
               },
               {
                 title: 'Custom Builds',
-                description: 'Need something non-standard? Include your dimensions, load, and handling details so partner suppliers that build to order can review them.',
+                description: 'Need something non-standard? Include your dimensions, load, and handling details so our team that build to order can review them.',
                 icon: '🎨',
                 stats: 'Build to order'
               },
               {
                 title: 'No Obligation',
-                description: 'Sending a quote request is free and does not commit you to anything. Review what a partner supplier offers and decide from there.',
+                description: 'Sending a quote request is free and does not commit you to anything. Review what our team offers and decide from there.',
                 icon: '🛡️',
                 stats: 'Free request'
               },
@@ -665,7 +665,7 @@ export default function ProductsPage() {
               <h3 className="text-2xl font-bold mb-4">Need Help Choosing?</h3>
               <p className="text-lg mb-6">
                 Send what you know about your load, handling, and storage in a free, no-obligation quote request.
-                We pass it to partner suppliers in our network, and a partner supplier follows up with options.
+                We pass it to our team, and our team follows up with options.
               </p>
               <Link href="/contact" className="inline-block px-8 py-4 bg-white text-primary-600 font-bold rounded-xl hover:bg-gray-100 transition-colors">
                 Request a Quote
@@ -688,8 +688,8 @@ export default function ProductsPage() {
               Ready to Request a Pallet Quote?
             </h2>
             <p className="text-xl mb-8 opacity-90">
-              Send a free, no-obligation quote request and a partner supplier follows up.
-              Requests come from across the US; availability depends on partner suppliers.
+              Send a free, no-obligation quote request and our team follows up.
+              Requests come from across the US; availability depends on our team.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Link

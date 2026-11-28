@@ -100,7 +100,7 @@ export default async function CityPage({ params }: Props) {
               <div className="bg-white p-8 rounded-2xl soft-shadow">
                 <p className="text-gray-700 mb-6">
                   Requests are welcome from {city.name} and nearby communities, including the areas below. Each request
-                  goes to partner suppliers in our network, and availability depends on partner suppliers.
+                  goes to our team, and availability depends on our team.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                   {city.serviceAreas.map((area, index) => (
@@ -149,14 +149,14 @@ export default async function CityPage({ params }: Props) {
               <div className="bg-white p-8 rounded-2xl soft-shadow">
                 <div className="space-y-6 text-gray-700 leading-relaxed">
                   <p>
-                    USA Pallet Solution is a referral service. We do not stock or deliver pallets ourselves. When you
-                    send a request from {city.name}, we pass it to partner suppliers in our network, who quote and
+                    USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
+                    send a request from {city.name}, we pass it to our team, who quote and
                     fulfill the work directly.
                   </p>
                   <p>
                     Whether you need standard pallets for everyday operations or something built to a specific size,
-                    the more detail you give, the easier it is for a partner supplier to follow up. Availability in
-                    {' '}{state.name} depends on partner suppliers.
+                    the more detail you give, the easier it is for our team to follow up. Availability in
+                    {' '}{state.name} depends on our team.
                   </p>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
                     {[
@@ -165,7 +165,7 @@ export default async function CityPage({ params }: Props) {
                       { title: 'Pallet Details', desc: 'Include size, quantity, material and condition' },
                       { title: 'Load Details', desc: 'Include load weight and how pallets will be handled' },
                       { title: 'Location Details', desc: `Tell us where in the ${city.name} area you are` },
-                      { title: 'Pricing by Quote', desc: 'Pricing comes from partner suppliers by quote' }
+                      { title: 'Pricing by Quote', desc: 'Pricing comes from USA Pallet Solution by quote' }
                     ].map((feature, index) => (
                       <div key={index} className="flex gap-3 p-4 bg-gradient-to-br from-primary-50 to-secondary-50 rounded-lg">
                         <svg className="w-6 h-6 text-secondary-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
@@ -184,16 +184,16 @@ export default async function CityPage({ params }: Props) {
 
             <div>
               <h2 className="text-4xl font-bold mb-8 text-gray-800">
-                Services Through Partner Suppliers in {city.name}
+                Services Nationwide in {city.name}
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {[
-                  { title: 'Pallet Sales', desc: 'New and recycled pallets in standard sizes, through partner suppliers', icon: '📦' },
-                  { title: 'Custom Pallets', desc: 'Custom-sized pallets built to your specifications by partner suppliers', icon: '🔧' },
-                  { title: 'Pallet Recycling', desc: 'Partner suppliers can buy or recycle used pallets; reusing a pallet avoids building a new one', icon: '♻️' },
-                  { title: 'Pickup and Delivery', desc: `Partner suppliers can arrange pickup or delivery in the ${city.name} area`, icon: '🚚' },
-                  { title: 'Heat-Treated Pallets', desc: 'ISPM 15 heat-treated pallets for export, from partner suppliers', icon: '🔥' },
-                  { title: 'Pallet Repair', desc: 'Partner suppliers can repair damaged pallets so they stay in use', icon: '🔨' }
+                  { title: 'Pallet Sales', desc: 'New and recycled pallets in standard sizes, across the United States', icon: '📦' },
+                  { title: 'Custom Pallets', desc: 'Custom-sized pallets built to your specifications by our team', icon: '🔧' },
+                  { title: 'Pallet Recycling', desc: 'Our team can buy or recycle used pallets; reusing a pallet avoids building a new one', icon: '♻️' },
+                  { title: 'Pickup and Delivery', desc: `Our team can arrange pickup or delivery in the ${city.name} area`, icon: '🚚' },
+                  { title: 'Heat-Treated Pallets', desc: 'ISPM 15 heat-treated pallets for export, from USA Pallet Solution', icon: '🔥' },
+                  { title: 'Pallet Repair', desc: 'Our team can repair damaged pallets so they stay in use', icon: '🔨' }
                 ].map((service, index) => (
                   <div
                     key={index}
@@ -218,8 +218,8 @@ export default async function CityPage({ params }: Props) {
                 Ready to Get Started in {city.name}?
               </h2>
               <p className="text-xl text-gray-600 mb-8">
-                Send a free, no-obligation quote request from {city.name} and a partner supplier follows up.
-                Availability depends on partner suppliers.
+                Send a free, no-obligation quote request from {city.name} and our team follows up.
+                Availability depends on current inventory and your location.
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link

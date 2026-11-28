@@ -294,7 +294,7 @@ export default function SizesPage() {
             >
               <h3 className="text-2xl font-bold mb-4">Exporting Internationally?</h3>
               <p className="text-lg mb-6 opacity-90">
-                Wood packaging in international trade generally has to meet ISPM 15. Tell us your destination and partner suppliers in our network can quote treated and marked pallets in the sizes they carry. Check current requirements for your destination.
+                Wood packaging in international trade generally has to meet ISPM 15. Tell us your destination and our team can quote treated and marked pallets in the sizes they carry. Check current requirements for your destination.
               </p>
               <Link href="/products/export-pallets" className="inline-block px-8 py-3 bg-white text-primary-600 font-bold rounded-lg hover:bg-gray-100 transition-colors">
                 Learn About Export Pallets
@@ -316,7 +316,7 @@ export default function SizesPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Need Help Choosing a Size?</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Send a free, no-obligation quote request with your load details. We pass it to partner suppliers in our network, and a partner supplier follows up. Requests are welcome from across the US; availability depends on partner suppliers.
+                Send a free, no-obligation quote request with your load details. We pass it to our team, and our team follows up. Requests are welcome from across the US; availability depends on our team.
               </p>
             </motion.div>
             <ContactForm productType="Size Guide Inquiry" />
@@ -663,7 +663,7 @@ export default function SizesPage() {
               Custom Pallet Sizes
             </motion.h2>
             <p className="text-gray-600 text-lg mb-12 max-w-3xl">
-              Sometimes standard sizes don't meet your requirements. Partner suppliers in our network can quote custom pallets built to the dimensions you need.
+              Sometimes standard sizes don't meet your requirements. Our team can quote custom pallets built to the dimensions you need.
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
@@ -753,7 +753,7 @@ export default function SizesPage() {
                   <div className="bg-primary-50 border border-primary-200 p-4 rounded-lg">
                     <div className="text-sm">
                       <div className="font-bold text-primary-700 mb-2">What to Include in Your Request:</div>
-                      <div className="text-gray-700">Dimensions, load weight, entry type, quantity, and how the pallets will be stored and shipped. Options and lead times vary by partner supplier.</div>
+                      <div className="text-gray-700">Dimensions, load weight, entry type, quantity, and how the pallets will be stored and shipped. Options and lead times depend on your location and order.</div>
                     </div>
                   </div>
                 </div>
@@ -768,7 +768,7 @@ export default function SizesPage() {
             >
               <h3 className="text-3xl font-bold mb-4">Need Custom Pallets?</h3>
               <p className="text-xl mb-6 opacity-90">
-                Send your specifications and we will pass them to partner suppliers in our network, who can quote on your requirements
+                Send your specifications and we will pass them to our team, who can quote on your requirements
               </p>
               <Link href="/products/custom-pallets" className="inline-block px-8 py-4 bg-white text-primary-600 font-bold rounded-lg hover:bg-gray-100 transition-colors">
                 Request Custom Quote
@@ -973,7 +973,7 @@ export default function SizesPage() {
               Cost Factors by Pallet Size
             </motion.h2>
             <p className="text-gray-600 text-lg mb-12 max-w-3xl">
-              Pallet size affects more than the purchase price. Pricing is by quote from partner suppliers, and the factors below help you compare options sensibly.
+              Pallet size affects more than the purchase price. Pricing is by quote from USA Pallet Solution, and the factors below help you compare options sensibly.
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -1260,7 +1260,7 @@ export default function SizesPage() {
                 },
                 {
                   question: 'Are plastic pallets available in the same sizes as wood pallets?',
-                  answer: 'Plastic pallets are widely made in common sizes such as 48" × 40". The range is narrower than wood because each size needs its own mold, so ask partner suppliers what they can quote.',
+                  answer: 'Plastic pallets are widely made in common sizes such as 48" × 40". The range is narrower than wood because each size needs its own mold, so ask our team what they can quote.',
                 },
                 {
                   question: 'How do I know if my warehouse racks fit standard pallets?',
@@ -1276,7 +1276,7 @@ export default function SizesPage() {
                 },
                 {
                   question: 'How long does it take to get custom-sized pallets?',
-                  answer: 'Lead times vary by partner supplier, specification and quantity. Include your timeline in your quote request and a partner supplier follows up.',
+                  answer: 'Lead times depend on your location and order, specification and quantity. Include your timeline in your quote request and our team follows up.',
                 },
                 {
                   question: 'What\'s the smallest pallet size available?',
@@ -1315,7 +1315,7 @@ export default function SizesPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6">Still Not Sure Which Size is Right?</h2>
               <p className="text-xl md:text-2xl mb-8 opacity-90">
-                Send a free, no-obligation quote request with your dimensions and load details, and a partner supplier in our network follows up.
+                Send a free, no-obligation quote request with your dimensions and load details, and our team follows up.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link href="/contact" className="px-10 py-4 bg-white text-primary-600 rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">

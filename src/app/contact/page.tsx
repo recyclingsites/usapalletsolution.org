@@ -17,7 +17,7 @@ export default function ContactPage() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Contact USA Pallet Solution</h1>
             <p className="text-xl md:text-2xl text-gray-700 mb-8">
-              Send a free, no-obligation quote request and we will pass it to partner suppliers in our network. We take requests from across the US; availability depends on partner suppliers.
+              Send a free, no-obligation quote request and we will pass it to our team. We take requests from across the US; availability depends on our team.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#contact-form" className="px-8 py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">
@@ -61,7 +61,7 @@ export default function ContactPage() {
               How a Request Works
             </motion.h2>
             <p className="text-center text-gray-600 text-lg mb-12 max-w-3xl mx-auto">
-              USA Pallet Solution is a referral service. Partner suppliers in our network quote your request and do the work.
+              USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -75,12 +75,12 @@ export default function ContactPage() {
                 {
                   step: '2',
                   title: 'We Pass It On',
-                  description: 'Your request goes to partner suppliers in our network.',
+                  description: 'Your request goes to our team.',
                   icon: '🤝',
                 },
                 {
                   step: '3',
-                  title: 'A Partner Supplier Follows Up',
+                  title: 'Receive Your Quote',
                   description: 'They contact you about pricing, availability and any questions.',
                   icon: '💬',
                 },

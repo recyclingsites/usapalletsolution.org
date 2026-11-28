@@ -16,7 +16,7 @@ export default function PlasticPalletsPage() {
               <span className="text-gray-300">Plastic Pallets</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-glow">Plastic Pallets</h1>
-            <p className="text-xl text-gray-300 max-w-3xl">Durable, weather-resistant plastic pallets, available through partner suppliers in our network</p>
+            <p className="text-xl text-gray-300 max-w-3xl">Durable, weather-resistant plastic pallets, available across the United States</p>
           </motion.div>
         </div>
       </section>
@@ -37,7 +37,7 @@ export default function PlasticPalletsPage() {
               Plastic pallets suit wet, washdown, and reusable closed-loop environments. They resist moisture,
               are easy to clean, and keep consistent dimensions. They usually cost more up front than wood, and
               their suitability for your product is something to confirm with the supplier. Availability depends
-              on partner suppliers, and pricing is by quote.
+              on our team, and pricing is by quote.
             </p>
           </motion.div>
 

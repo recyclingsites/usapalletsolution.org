@@ -8,11 +8,11 @@ export default function DisposalPage() {
   const detailFaqs = [
     {
       question: 'Is pallet disposal free?',
-      answer: 'It depends on the pallets and the partner supplier. Pallets in good condition may have resale value, while broken or contaminated pallets usually cost more to deal with. Pricing is by quote from partner suppliers. The quote request itself is free and carries no obligation.',
+      answer: 'It depends on the pallets and our team. Pallets in good condition may have resale value, while broken or contaminated pallets usually cost more to deal with. Pricing is by quote from USA Pallet Solution. The quote request itself is free and carries no obligation.',
     },
     {
       question: 'What happens to pallets after disposal?',
-      answer: 'That varies by partner supplier and local outlets. Reusable pallets may go back into service, and clean wood is often ground into mulch or animal bedding or used as biomass fuel. Ask the partner supplier how it handles the material.',
+      answer: 'That depends on your location and order and local outlets. Reusable pallets may go back into service, and clean wood is often ground into mulch or animal bedding or used as biomass fuel. Ask our team how it handles the material.',
     },
     {
       question: 'What about pallets that held hazardous material?',
@@ -20,15 +20,15 @@ export default function DisposalPage() {
     },
     {
       question: 'When can a disposal pickup be scheduled?',
-      answer: 'Timing depends on the partner supplier and on your location and quantity. Put your preferred dates in your request, and a partner supplier follows up to discuss what is possible.',
+      answer: 'Timing depends on our team and on your location and quantity. Put your preferred dates in your request, and our team follows up to discuss what is possible.',
     },
     {
       question: 'Is there a minimum quantity for disposal pickup?',
-      answer: 'Minimums are set by each partner supplier. Very small quantities can be harder to collect economically, so also check whether your local transfer station or recycling center accepts pallets.',
+      answer: 'Minimums are set based on your location and order. Very small quantities can be harder to collect economically, so also check whether your local transfer station or recycling center accepts pallets.',
     },
     {
       question: 'Can you help with entire warehouse clearouts?',
-      answer: 'You can send a request for a full clearout. Give the approximate quantity, the pallet condition, and your site access, and a partner supplier follows up to say whether it can take on the project.',
+      answer: 'You can send a request for a full clearout. Give the approximate quantity, the pallet condition, and your site access, and our team follows up to say whether it can take on the project.',
     },
     {
       question: 'How are pallets with nails or metal parts handled?',
@@ -39,19 +39,19 @@ export default function DisposalPage() {
   const faqItems = [
     {
       question: 'What pallet disposal methods are used?',
-      answer: 'Reuse and recycling are the usual first choices. Pallets that can be used again may be repaired or resold, and other clean wood may be ground for mulch, biomass, or fuel. Methods vary by partner supplier.',
+      answer: 'Reuse and recycling are the usual first choices. Pallets that can be used again may be repaired or resold, and other clean wood may be ground for mulch, biomass, or fuel. Methods depend on your location and order.',
     },
     {
       question: 'Can I get paperwork for disposed pallets?',
-      answer: 'Ask when you discuss your quote. If you need a receipt or a record of what was collected, say so in your request and the partner supplier can tell you what it provides.',
+      answer: 'Ask when you discuss your quote. If you need a receipt or a record of what was collected, say so in your request and our team can tell you what it provides.',
     },
     {
       question: 'Can contaminated or unsafe pallets be taken?',
-      answer: 'Some partner suppliers may accept pallets with spills, mold, or other contamination, and others will not. Describe the condition honestly in your request so the partner supplier can decide.',
+      answer: 'Some our team may accept pallets with spills, mold, or other contamination, and others will not. Describe the condition honestly in your request so our team can decide.',
     },
     {
       question: 'Is on-site pallet removal available?',
-      answer: 'Pickup from your site is available through partner suppliers where offered. Availability depends on your location and quantity.',
+      answer: 'Pickup from your site is available across the United States where offered. Availability depends on your location and quantity.',
     },
     {
       question: 'What are the benefits of responsible pallet disposal?',
@@ -85,7 +85,7 @@ export default function DisposalPage() {
               <span className="text-gray-700">Disposal Services</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Responsible Pallet Disposal</h1>
-            <p className="text-xl text-gray-700 max-w-3xl">Request removal of broken or unwanted pallets through partner suppliers, where offered. We take requests from across the US; availability depends on partner suppliers.</p>
+            <p className="text-xl text-gray-700 max-w-3xl">Request removal of broken or unwanted pallets across the United States, where offered. We take requests from across the US; availability depends on our team.</p>
           </motion.div>
         </div>
       </section>
@@ -96,16 +96,16 @@ export default function DisposalPage() {
             <h2 className="text-4xl font-bold mb-8 text-primary-600">Professional Disposal Services</h2>
             <div className="prose prose-lg max-w-none text-gray-700">
               <p className="mb-6 leading-relaxed">
-                When pallets can no longer be repaired or reused, they still need somewhere to go. USA Pallet Solution is a referral service: you send one request and we pass it to partner suppliers in our network, who quote and handle removal where offered. We do not collect or process pallets ourselves.
+                When pallets can no longer be repaired or reused, they still need somewhere to go. USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
               </p>
               <p className="mb-6 leading-relaxed">
                 Leaving broken pallets to pile up has real costs. Stacks of dry wood are a fire hazard, loose nails and boards are a safety risk, and pests can settle in. Rules on dumping and burning vary by location, and treated wood can need particular care, so check current regulations before disposing of pallets yourself.
               </p>
               <p className="mb-6 leading-relaxed">
-                Disposal does not have to mean landfill. Reusing a pallet avoids building a new one, and pallets beyond repair may still yield usable parts. Clean wood can often be ground into mulch or animal bedding or used as biomass fuel, depending on the outlets a partner supplier has available.
+                Disposal does not have to mean landfill. Reusing a pallet avoids building a new one, and pallets beyond repair may still yield usable parts. Clean wood can often be ground into mulch or animal bedding or used as biomass fuel, depending on the outlets our team has available.
               </p>
               <p className="mb-6 leading-relaxed">
-                A clear request helps. Tell the partner supplier how many pallets you have, what condition they are in, whether anything has been spilled on them, and how they can be reached and loaded. If you need a receipt or other paperwork for your records, ask when you discuss your quote.
+                A clear request helps. Tell our team how many pallets you have, what condition they are in, whether anything has been spilled on them, and how they can be reached and loaded. If you need a receipt or other paperwork for your records, ask when you discuss your quote.
               </p>
             </div>
           </motion.div>
@@ -144,7 +144,7 @@ export default function DisposalPage() {
             viewport={{ once: true }}
             className="text-center text-gray-600 mb-12 max-w-3xl mx-auto"
           >
-            A typical sequence once a partner supplier takes on the job. Exact steps vary by supplier.
+            A typical sequence once our team takes on the job. Exact steps vary by supplier.
           </motion.p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
@@ -233,7 +233,7 @@ export default function DisposalPage() {
             </div>
             <div className="mt-6 p-4 bg-gradient-to-r from-secondary-100 to-primary-100 rounded-lg text-center">
               <p className="text-primary-600 font-bold">Reuse Comes First</p>
-              <p className="text-sm text-gray-600 mt-1">Reusing a pallet avoids building a new one. Ask the partner supplier what outlets are available in your area.</p>
+              <p className="text-sm text-gray-600 mt-1">Reusing a pallet avoids building a new one. Ask our team what outlets are available in your area.</p>
             </div>
           </motion.div>
         </div>
@@ -375,7 +375,7 @@ export default function DisposalPage() {
                 {[
                   { document: 'Pickup Receipt', description: 'A record of when pallets were collected and by whom' },
                   { document: 'Load Count or Weight', description: 'A record of how much material was removed' },
-                  { document: 'Your Own Requirements', description: 'Tell the partner supplier what your records need; what is provided varies' },
+                  { document: 'Your Own Requirements', description: 'Tell our team what your records need; what is provided varies' },
                 ].map((item, index) => (
                   <li key={index} className="flex gap-3 items-start">
                     <svg className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
@@ -465,7 +465,7 @@ export default function DisposalPage() {
               ))}
             </div>
             <p className="text-sm text-gray-600 mt-6 text-center">
-              Pricing is by quote from partner suppliers and depends on your location, quantity, and pallet condition.
+              Pricing is by quote from USA Pallet Solution and depends on your location, quantity, and pallet condition.
             </p>
           </motion.div>
         </div>
@@ -538,7 +538,7 @@ export default function DisposalPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-white">Need Responsible Pallet Disposal?</h2>
             <p className="text-xl text-white/90 mb-8">
-              Send a free, no-obligation quote request and a partner supplier follows up. Availability depends on partner suppliers.
+              Send a free, no-obligation quote request and our team follows up. Availability depends on current inventory and your location.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

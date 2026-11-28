@@ -16,7 +16,7 @@ export default function MetalPalletsPage() {
               <span className="text-gray-300">Metal Pallets</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-glow">Metal Pallets</h1>
-            <p className="text-xl text-gray-300 max-w-3xl">Steel and aluminum pallets for heavy-duty applications, available through partner suppliers in our network</p>
+            <p className="text-xl text-gray-300 max-w-3xl">Steel and aluminum pallets for heavy-duty applications, available across the United States</p>
           </motion.div>
         </div>
       </section>
@@ -35,7 +35,7 @@ export default function MetalPalletsPage() {
               Metal pallets suit heavy loads and harsh conditions. Steel offers high strength, does not burn, and
               has a long service life, while aluminum is lighter. They are often used in automotive and heavy
               manufacturing. They usually cost more up front than wood or plastic, so they tend to make sense for
-              long-term reuse. Availability depends on partner suppliers, and pricing is by quote.
+              long-term reuse. Availability depends on current inventory and your location.
             </p>
           </motion.div>
 
