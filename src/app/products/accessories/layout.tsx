@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Pallet Accessories | Collars, Covers, Strapping and Load Securing Supplies',
-  description: 'Request quotes on pallet collars, slip sheets, corner protectors, strapping, and covers, available through partner suppliers.',
+  description: 'Request quotes on pallet collars, slip sheets, corner protectors, strapping, and covers, available across the United States.',
   alternates: { canonical: '/products/accessories/' },
 }
 

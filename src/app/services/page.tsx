@@ -7,37 +7,37 @@ import Link from 'next/link'
 const services = [
   {
     title: 'Pallet Buying',
-    description: 'Have used pallets to sell? Partner suppliers may buy them, depending on type, condition and location',
+    description: 'Have used pallets to sell? Our team may buy them, depending on type, condition and location',
     href: '/services/buying',
     icon: '💰',
   },
   {
     title: 'Pallet Selling',
-    description: 'Need pallets? Request new or used pallets from partner suppliers in our network',
+    description: 'Need pallets? Request new or used pallets from USA Pallet Solution',
     href: '/services/selling',
     icon: '🏪',
   },
   {
     title: 'Pallet Recycling',
-    description: 'Request recycling and refurbishment through partner suppliers',
+    description: 'Request recycling and refurbishment across the United States',
     href: '/services/recycling',
     icon: '♻️',
   },
   {
     title: 'Transportation',
-    description: 'Request pallet delivery or pickup through partner suppliers',
+    description: 'Request pallet delivery or pickup across the United States',
     href: '/services/transportation',
     icon: '🚚',
   },
   {
     title: 'Pallet Repair',
-    description: 'Request repair of damaged pallets through partner suppliers',
+    description: 'Request repair of damaged pallets across the United States',
     href: '/services/repair',
     icon: '🔧',
   },
   {
     title: 'Disposal Services',
-    description: 'Request removal and disposal of unwanted pallets through partner suppliers',
+    description: 'Request removal and disposal of unwanted pallets across the United States',
     href: '/services/disposal',
     icon: '🗑️',
   },
@@ -47,23 +47,23 @@ export default function ServicesPage() {
   const faqItems = [
     {
       question: 'What types of pallets can I request?',
-      answer: 'You can send a request for wooden, plastic, metal, block and custom pallets, in new or used grades, including heat-treated pallets for export. Availability depends on partner suppliers.',
+      answer: 'You can send a request for wooden, plastic, metal, block and custom pallets, in new or used grades, including heat-treated pallets for export. Availability depends on current inventory and your location.',
     },
     {
       question: 'What areas do you cover?',
-      answer: 'We take requests from across the US. Availability depends on partner suppliers near your location.',
+      answer: 'We take requests from across the US. Availability depends on current inventory and your location.',
     },
     {
       question: 'What happens after I send a request?',
-      answer: 'We pass your request to partner suppliers in our network. A partner supplier follows up with you about your request.',
+      answer: 'We pass your request to our team. Our team follows up with you about your request.',
     },
     {
       question: 'How does pricing work?',
-      answer: 'Pricing is by quote from partner suppliers. It depends on factors such as pallet type, condition, quantity and location. The quote request itself is free and carries no obligation.',
+      answer: 'Pricing is by quote from USA Pallet Solution. It depends on factors such as pallet type, condition, quantity and location. The quote request itself is free and carries no obligation.',
     },
     {
       question: 'Are recycling and reuse options available?',
-      answer: 'Yes, through partner suppliers. Reusing or repairing a pallet avoids building a new one, and wood that cannot be reused can often be ground into other products.',
+      answer: 'Yes, across the United States. Reusing or repairing a pallet avoids building a new one, and wood that cannot be reused can often be ground into other products.',
     },
   ]
 
@@ -89,9 +89,9 @@ export default function ServicesPage() {
 
         <div className="container mx-auto px-4 relative z-10">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Pallet Services Through Our Network</h1>
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Nationwide Pallet Services</h1>
             <p className="text-xl text-gray-700 max-w-3xl mb-8">
-              USA Pallet Solution is a referral service. Tell us what you need, from buying pallets to disposing of old ones, and we pass your request to partner suppliers. Requests are welcome from across the US; availability depends on partner suppliers.
+              USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
             </p>
           </motion.div>
         </div>
@@ -124,16 +124,16 @@ export default function ServicesPage() {
             <h2 className="text-4xl font-bold mb-8 text-primary-600">One Request for Your Pallet Needs</h2>
             <div className="prose prose-lg max-w-none text-gray-700">
               <p className="mb-6 leading-relaxed">
-                USA Pallet Solution connects businesses with partner suppliers for pallet services across the United States. We do not own a yard, trucks or a plant. You send a free, no-obligation quote request, we pass it to partner suppliers in our network, and a partner supplier follows up to quote and fulfil the work.
+                USA Pallet Solution provides pallet supply, buyback, recycling, repair, and delivery across the United States. Send one free, no-obligation quote request and our team follows up with pricing and scheduling.
               </p>
               <p className="mb-6 leading-relaxed">
                 Pallets are a basic part of manufacturing, warehousing and distribution, and most operations need several things from them over time: a supply of pallets that fit the load, somewhere for surplus pallets to go, repairs for the damaged ones and removal for those at the end of their life. Finding a separate supplier for each of those takes time, so a single request form covers all of them.
               </p>
               <p className="mb-6 leading-relaxed">
-                A good request makes for a useful quote. Say what you need, the pallet type and size, the approximate quantity, the condition if you are selling or recycling, and where the pallets are or need to go. Whether you need pallets for a new warehouse, want to sell surplus stock, have damaged units to repair or need old pallets removed, the same details help a partner supplier respond to your request.
+                A good request makes for a useful quote. Say what you need, the pallet type and size, the approximate quantity, the condition if you are selling or recycling, and where the pallets are or need to go. Whether you need pallets for a new warehouse, want to sell surplus stock, have damaged units to repair or need old pallets removed, the same details help our team respond to your request.
               </p>
               <p className="mb-6 leading-relaxed">
-                Reuse is often a practical option. Reusing a pallet avoids building a new one, repairing a damaged pallet can keep it in service, and wood that cannot be reused can often be ground into products such as mulch. If reuse or recycling matters to you, say so in your request and a partner supplier can tell you what is available.
+                Reuse is often a practical option. Reusing a pallet avoids building a new one, repairing a damaged pallet can keep it in service, and wood that cannot be reused can often be ground into products such as mulch. If reuse or recycling matters to you, say so in your request and our team can tell you what is available.
               </p>
             </div>
           </motion.div>
@@ -156,7 +156,7 @@ export default function ServicesPage() {
             viewport={{ once: true }}
             className="text-center text-gray-600 mb-16 max-w-3xl mx-auto"
           >
-            From buying and selling to recycling and transportation, send one request and we pass it to partner suppliers in our network.
+            From buying and selling to recycling and transportation, send one request and we pass it to our team.
           </motion.p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service, index) => (
@@ -205,11 +205,11 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
             {[
               { icon: '📋', title: 'One Simple Request', description: 'Describe what you need once using the quote request form, instead of contacting suppliers one at a time.' },
-              { icon: '🤝', title: 'Partner Suppliers', description: 'We pass your request to partner suppliers in our network, who quote and fulfil the work.' },
-              { icon: '🌍', title: 'Requests From Across the US', description: 'We take requests from across the US. Availability depends on partner suppliers.' },
-              { icon: '✓', title: 'Free, No Obligation', description: 'Sending a quote request is free, and you are not committed to anything until you agree terms with a partner supplier.' },
-              { icon: '📦', title: 'Wood, Plastic and Metal', description: 'Requests can cover common pallet materials and sizes, plus custom builds where a partner supplier offers them.' },
-              { icon: '💬', title: 'Pricing by Quote', description: 'Pricing comes from partner suppliers as a quote based on your request, so you can review it before deciding.' },
+              { icon: '🤝', title: 'Our Team', description: 'We pass your request to our team, who quote and fulfil the work.' },
+              { icon: '🌍', title: 'Requests From Across the US', description: 'We take requests from across the US. Availability depends on current inventory and your location.' },
+              { icon: '✓', title: 'Free, No Obligation', description: 'Sending a quote request is free, and you are not committed to anything until you agree terms with our team.' },
+              { icon: '📦', title: 'Wood, Plastic and Metal', description: 'Requests can cover common pallet materials and sizes, plus custom builds where our team offers them.' },
+              { icon: '💬', title: 'Pricing by Quote', description: 'Pricing comes from USA Pallet Solution as a quote based on your request, so you can review it before deciding.' },
               { icon: '🔄', title: 'Buy, Sell or Clear Out', description: 'The same form works whether you need pallets, have pallets to sell or want old pallets taken away.' },
               { icon: '🌱', title: 'Reuse Options', description: 'Ask about used, repaired or recycled options. Reusing a pallet avoids building a new one.' },
             ].map((benefit, index) => (
@@ -283,9 +283,9 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               { step: '1', title: 'Send a Request', description: 'Use the online form to tell us what you need. It is a free, no-obligation quote request.' },
-              { step: '2', title: 'We Pass It On', description: 'We pass your request to partner suppliers in our network.' },
-              { step: '3', title: 'Get a Follow-Up', description: 'A partner supplier follows up with you about your request, including pricing by quote.' },
-              { step: '4', title: 'Decide and Arrange', description: 'If the quote suits you, you arrange delivery, pickup or service directly with the partner supplier.' },
+              { step: '2', title: 'We Pass It On', description: 'We pass your request to our team.' },
+              { step: '3', title: 'Get a Follow-Up', description: 'Our team follows up with you about your request, including pricing by quote.' },
+              { step: '4', title: 'Decide and Arrange', description: 'If the quote suits you, you arrange delivery, pickup or service directly with our team.' },
             ].map((step, index) => (
               <motion.div
                 key={index}
@@ -354,7 +354,7 @@ export default function ServicesPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-primary-600">Ready to Get Started?</h2>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Send a free, no-obligation quote request and we will pass it to partner suppliers in our network.
+              Send a free, no-obligation quote request and we will pass it to our team.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

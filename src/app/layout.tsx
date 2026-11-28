@@ -12,8 +12,8 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://usapalletsolution.org'),
-  title: 'USA Pallet Solution | Pallet Quotes from Partner Suppliers Nationwide',
-  description: 'Request free, no-obligation quotes to buy, sell, recycle, repair, or move pallets. Requests from across the US go to partner suppliers; availability depends on your area.',
+  title: 'USA Pallet Solution | Buy, Sell & Recycle Pallets Nationwide',
+  description: 'Buy new and recycled 48x40 wood, plastic, and export pallets, sell surplus pallets, or schedule pallet recycling and pickup across the United States. Free quote.',
   manifest: '/site.webmanifest',
   alternates: {
     canonical: '/',
@@ -66,8 +66,8 @@ posthog.register({ site: location.hostname.replace(/^www[.]/, '') })`,
               <div>
                 <h3 className="text-xl font-bold text-primary-600 mb-4">USA Pallet Solution</h3>
                 <p className="text-gray-600 text-sm">
-                  A referral service for pallet buyers and sellers across the United States.
-                  Requests go to partner suppliers in our network; availability depends on your area.
+                  New and recycled wood, plastic, and export pallets, surplus pallet buyback,
+                  repair, and pallet recycling for businesses across the United States.
                 </p>
               </div>
               <div>
@@ -91,7 +91,7 @@ posthog.register({ site: location.hostname.replace(/^www[.]/, '') })`,
             </div>
             <div className="mt-8 pt-8 border-t border-primary-100 text-center text-gray-500 text-sm">
               <p>&copy; {new Date().getFullYear()} USA Pallet Solution. All rights reserved.</p>
-              <p className="mt-2">USA Pallet Solution is a referral service. Quotes are fulfilled by partner suppliers in our network.</p>
+              <p className="mt-2">USA Pallet Solution works with local pallet yards across the United States to fulfill pickup, delivery, and recycling orders.</p>
             </div>
           </div>
         </footer>

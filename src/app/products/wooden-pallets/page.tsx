@@ -24,7 +24,7 @@ export default function WoodenPalletsPage() {
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-glow">Wooden Pallets</h1>
             <p className="text-xl text-gray-300 max-w-3xl">
-              The standard choice for most material handling, available through partner suppliers in our network
+              The standard choice for most material handling, available across the United States
             </p>
           </motion.div>
         </div>
@@ -52,8 +52,8 @@ export default function WoodenPalletsPage() {
               <h2 className="text-4xl font-bold mb-6 text-primary-400">Product Overview</h2>
               <p className="text-gray-300 text-lg leading-relaxed mb-6">
                 Wooden pallets are built to handle shipping, storage, and repeated forklift use, and they are
-                easy to repair. Through partner suppliers you can request new or used pallets in common sizes
-                and specifications. Availability depends on partner suppliers, and pricing is by quote.
+                easy to repair. Through our team you can request new or used pallets in common sizes
+                and specifications. Availability depends on current inventory and your location.
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 If your pallets will ship abroad, ask for ISPM 15 heat treatment, which means a core temperature
@@ -164,7 +164,7 @@ export default function WoodenPalletsPage() {
                   { icon: '💰', title: 'Cost-Effective', description: 'Usually the lowest purchase cost of the common materials' },
                   { icon: '🌍', title: 'Versatile', description: 'Suitable for various applications' },
                   { icon: '✓', title: 'Export Option', description: 'Can be heat-treated and marked under ISPM 15' },
-                  { icon: '📦', title: 'Easy to Source', description: 'Common sizes are widely used; availability depends on partner suppliers' },
+                  { icon: '📦', title: 'Easy to Source', description: 'Common sizes are widely used; availability depends on our team' },
                 ].map((benefit, index) => (
                   <motion.div
                     key={index}

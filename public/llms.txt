@@ -1,15 +1,15 @@
 # USA Pallet Solution
 
-> USA Pallet Solution is a referral service. Visitors send a free, no-obligation quote request to buy, sell, recycle, repair, move, or dispose of pallets, and the request goes to partner suppliers in our network. Requests come from across the United States; availability depends on partner suppliers. Pricing is by quote from partner suppliers.
+> USA Pallet Solution supplies new and recycled wood, plastic, metal, and export pallets, buys surplus used pallets, and provides pallet recycling, repair, and dock pickup across the United States.
 
 ## Main pages
 
-- [Home](https://usapalletsolution.org/): Overview of the service
-- [About](https://usapalletsolution.org/about/): How the referral service and quotes work
+- [Home](https://usapalletsolution.org/): Nationwide pallet supply, buyback, and recycling
+- [About](https://usapalletsolution.org/about/): About USA Pallet Solution
 - [Request a quote](https://usapalletsolution.org/contact/): Quote form and contact details
 - [Size guide](https://usapalletsolution.org/sizes/): Common pallet sizes
 - [Resources](https://usapalletsolution.org/resources/): Pallet buying and handling guidance
-- [Locations](https://usapalletsolution.org/locations/): State and city pages
+- [Locations](https://usapalletsolution.org/locations/): State and city service areas
 
 ## Products
 
@@ -23,9 +23,9 @@
 
 ## Services
 
-- [Services](https://usapalletsolution.org/services/): Overview of services through partner suppliers
-- [Pallet buying](https://usapalletsolution.org/services/buying/): Selling your used pallets to partner suppliers
-- [Pallet selling](https://usapalletsolution.org/services/selling/): Buying pallets from partner suppliers
+- [Services](https://usapalletsolution.org/services/): Overview of pallet services
+- [Pallet buying](https://usapalletsolution.org/services/buying/): Selling your used pallets
+- [Pallet selling](https://usapalletsolution.org/services/selling/): Buying new and recycled pallets
 - [Recycling](https://usapalletsolution.org/services/recycling/)
 - [Transportation](https://usapalletsolution.org/services/transportation/)
 - [Repair](https://usapalletsolution.org/services/repair/)

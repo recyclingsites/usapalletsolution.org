@@ -16,7 +16,7 @@ export default function CustomPalletsPage() {
               <span className="text-gray-300">Custom Pallets</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-glow">Custom Pallets</h1>
-            <p className="text-xl text-gray-300 max-w-3xl">Pallets built to your specifications, available through partner suppliers in our network</p>
+            <p className="text-xl text-gray-300 max-w-3xl">Pallets built to your specifications, available across the United States</p>
           </motion.div>
         </div>
       </section>
@@ -36,7 +36,7 @@ export default function CustomPalletsPage() {
               specific materials, or particular features for your load and handling equipment.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed">
-              Send your requirements in a free, no-obligation quote request. We pass it to partner suppliers in our
+              Send your requirements in a free, no-obligation quote request. We pass it to our team in our
               network, and those that build to order can review your specifications. Availability depends on partner
               suppliers, and pricing is by quote.
             </p>
@@ -86,7 +86,7 @@ export default function CustomPalletsPage() {
             <div className="space-y-6">
               {[
                 { step: '01', title: 'Request', description: 'You send your dimensions, load, and handling details through the quote form' },
-                { step: '02', title: 'Follow-Up', description: 'We pass your request to partner suppliers, and a partner supplier follows up' },
+                { step: '02', title: 'Follow-Up', description: 'We pass your request to our team, and our team follows up' },
                 { step: '03', title: 'Design and Quote', description: 'The supplier works out the design with you and quotes it' },
                 { step: '04', title: 'Sample', description: 'Ask the supplier whether a sample is available for testing' },
                 { step: '05', title: 'Production and Delivery', description: 'The supplier builds your order and arranges delivery with you' },

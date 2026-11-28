@@ -36,6 +36,7 @@ const ATTRIBUTION_KEYS = [
   '_1db_msclkid',
   '_1db_ttclid',
   '_1db_ga_client_id',
+  '_1db_posthog_distinct_id',
 ]
 
 // 1DB names a bad field by its own key; the form knows it by this name.

@@ -7,34 +7,83 @@ import Link from 'next/link'
 export default function Home() {
   const faqItems = [
     {
-      question: 'Can I request pallets anywhere in the US?',
-      answer: 'We take requests from across the US. Availability depends on partner suppliers in our network and on your location, so a partner supplier will confirm what can be arranged for your area.',
+      question: 'Can I order pallets or schedule pickup anywhere in the US?',
+      answer: 'Yes. USA Pallet Solution serves warehouses, manufacturers, and distributors across the United States. Share your pallet size, grade, quantity, and ZIP code to receive current pricing and local delivery or pickup timing.',
     },
     {
-      question: 'Can I request heat-treated pallets for export?',
-      answer: 'Yes. Partner suppliers can quote ISPM 15 pallets where available. ISPM 15 heat treatment means a core temperature of 56 °C for 30 minutes, and treated wood carries the IPPC mark. Rules vary by destination, so check current regulations for the country you ship to.',
+      question: 'Are heat-treated ISPM 15 pallets available for export?',
+      answer: 'Yes. Heat-treated pallets stamped with the IPPC mark for ISPM 15 international export are available by quote. Include your destination, dimensions, load weight, and quantity in your request to confirm availability and documentation.',
     },
     {
-      question: 'Can I sell used or surplus pallets?',
-      answer: 'Yes. Send the quantity, condition and location, and we pass your request to partner suppliers. Whether they can buy or collect the pallets, and at what price, depends on the supplier and the pallets.',
+      question: 'How do I sell used or surplus pallets?',
+      answer: 'Submit your pallet count, size (such as 48x40 GMA), condition, and ZIP code through our quote form. We evaluate commercial wood and plastic pallet loads for buyback and coordinate dock pickup.',
     },
     {
-      question: 'What pallet sizes can I request?',
-      answer: 'Common requests include the standard 48x40 GMA pallet, Euro pallets, 1200x1000 mm pallets, half pallets and custom dimensions. Availability depends on partner suppliers.',
+      question: 'What pallet sizes and materials do you supply?',
+      answer: 'We supply standard 48x40 GMA wood pallets in Grade A, Grade B, and new builds, plus Euro pallets, 1200x1000 mm, half pallets, plastic pallets, metal pallets, and custom dimensions.',
     },
     {
-      question: 'What happens after I send a request?',
-      answer: 'We pass your request to partner suppliers in our network, and a partner supplier follows up with you about pricing, availability and next steps. The quote request is free and carries no obligation.',
+      question: 'What happens after I send a quote request?',
+      answer: 'Our team reviews your specifications and ZIP code and follows up with pricing, current availability, and delivery or pickup scheduling. Requesting a quote is free and carries no obligation.',
     },
   ]
 
   const organizationSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'USA Pallet Solution',
-    url: 'https://usapalletsolution.org',
-    description: 'A referral service that passes pallet quote requests to partner suppliers.',
-    areaServed: { '@type': 'Country', name: 'United States' },
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': 'https://usapalletsolution.org/#organization',
+        name: 'USA Pallet Solution',
+        url: 'https://usapalletsolution.org',
+        email: 'info@usapalletsolution.org',
+        description:
+          'USA Pallet Solution supplies new and recycled wood, plastic, metal, and export pallets, buys surplus used pallets, and provides pallet recycling, repair, and delivery across the United States.',
+        areaServed: { '@type': 'Country', name: 'United States' },
+      },
+      {
+        '@type': 'Service',
+        '@id': 'https://usapalletsolution.org/#service',
+        name: 'Nationwide Pallet Supply, Buyback & Recycling',
+        provider: { '@id': 'https://usapalletsolution.org/#organization' },
+        serviceType: 'Wood & Plastic Pallet Supply, Used Pallet Buyback, and Pallet Recycling',
+        areaServed: { '@type': 'Country', name: 'United States' },
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: 'USA Pallet Solution Services',
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'New & Recycled 48x40 Wood, Plastic & Metal Pallets',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Surplus Used Pallet Buyback & Dock Pickup',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Commercial Pallet Recycling, Disposal & Repair',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Custom-Size & Heat-Treated ISPM-15 Export Pallets',
+              },
+            },
+          ],
+        },
+      },
+    ],
   }
 
   const faqSchema = {
@@ -70,12 +119,12 @@ export default function Home() {
               <span className="block text-primary-600">Solution</span>
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 mb-6 max-w-3xl mx-auto">
-              Quotes for Buying, Selling, Recycling, Repair, Pickup and Delivery of Pallets Through Partner Suppliers
+              Buy, Sell, Recycle, Repair &amp; Deliver Wood, Plastic, and Export Pallets Nationwide
             </p>
             <p className="text-lg text-gray-500 mb-8 max-w-4xl mx-auto leading-relaxed">
-              USA Pallet Solution is a referral service. Tell us what you need, whether that is pallets to buy,
-              pallets to sell or pallets to clear out, and we pass your request to partner suppliers in our network,
-              who quote and fulfil the work. We take requests from across the US; availability depends on partner suppliers.
+              USA Pallet Solution supplies new and recycled 48x40 pallets, buys surplus commercial
+              pallets, and coordinates pallet recycling, repair, and dock pickup across the United
+              States. Send one request for a free, no-obligation quote.
             </p>
             <div className="flex flex-wrap gap-4 justify-center mb-8">
               <Link href="/products" className="px-8 py-4 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-semibold transition-all transform hover:scale-105 soft-shadow">
@@ -105,7 +154,7 @@ export default function Home() {
                 <svg className="w-5 h-5 text-secondary-500" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
-                <span>Pricing by Quote From Partner Suppliers</span>
+                <span>Free, No-Obligation Quotes</span>
               </div>
             </div>
           </motion.div>
@@ -124,14 +173,14 @@ export default function Home() {
             How a Quote Request Works
           </motion.h2>
           <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto text-lg">
-            We do not stock pallets or run trucks ourselves. We connect your request with partner suppliers
-            in our network, and they handle the quote and the work.
+            We do not stock pallets or run trucks ourselves. We connect your request with our team
+            nationwide, and they handle the quote and the work.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto mb-12">
             {[
               { number: '1', label: 'Send Your Request', description: 'Pallet type, quantity, condition and location', icon: '📝' },
-              { number: '2', label: 'We Pass It On', description: 'Your request goes to partner suppliers in our network', icon: '🤝' },
-              { number: '3', label: 'Get a Follow-Up', description: 'A partner supplier follows up with pricing and availability', icon: '💬' },
+              { number: '2', label: 'We Pass It On', description: 'Your request goes to our team', icon: '🤝' },
+              { number: '3', label: 'Get a Follow-Up', description: 'Our team follows up with pricing and availability', icon: '💬' },
               { number: '4', label: 'Decide', description: 'No obligation; go ahead only if the quote suits you', icon: '✅' },
             ].map((stat, index) => (
               <motion.div
@@ -182,7 +231,7 @@ export default function Home() {
                 {
                   image: '/images/2.jpg',
                   title: 'Stacked Wood Pallets',
-                  description: 'Stacked new or used wood pallets. Mention the size and grade you want so partner suppliers can quote the right ones.',
+                  description: 'Stacked new or used wood pallets. Mention the size and grade you want so our team can quote the right ones.',
                   badge: 'Wood Pallets',
                   alt: 'Tall stacks of wood pallets in a warehouse'
                 },
@@ -203,7 +252,7 @@ export default function Home() {
                 {
                   image: '/images/5.jpg',
                   title: 'Loading for Delivery',
-                  description: 'Pallets are often moved by the truckload. Partner suppliers can arrange pickup or delivery where available.',
+                  description: 'Pallets are often moved by the truckload. Our team can arrange pickup or delivery where available.',
                   badge: 'Transportation',
                   alt: 'Worker loading wood pallets into a truck'
                 },
@@ -269,11 +318,11 @@ export default function Home() {
               className="mb-16 text-center"
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-800">
-                Pallet Services Through Partner Suppliers
+                Pallet Services Nationwide
               </h2>
               <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
                 From sourcing and delivery to recycling and disposal, one free request covers it. We pass
-                what you need to partner suppliers in our network, who quote and carry out the work.
+                what you need to our team, who quote and carry out the work.
               </p>
             </motion.div>
 
@@ -281,21 +330,21 @@ export default function Home() {
               {[
                 {
                   title: 'Pallet Buying & Selling',
-                  description: 'Request new or used pallets, or offer surplus pallets for sale. Partner suppliers quote on the type, quantity, condition and location.',
+                  description: 'Request new or used pallets, or offer surplus pallets for sale. Our team quote on the type, quantity, condition and location.',
                   features: ['New and used pallets', 'Surplus pallets for sale', 'Standard and custom sizes', 'Pricing by quote'],
                   icon: '💰',
                   link: '/services/buying'
                 },
                 {
                   title: 'Custom Pallets',
-                  description: 'Need a size or build that is not standard? Send your dimensions and load details and partner suppliers can quote where they are able to build it.',
+                  description: 'Need a size or build that is not standard? Send your dimensions and load details and our team can quote where they are able to build it.',
                   features: ['Non-standard sizes', 'Wood, plastic or metal', 'Load details help', 'Availability varies'],
                   icon: '🏭',
                   link: '/products/custom-pallets'
                 },
                 {
                   title: 'Pallet Recycling',
-                  description: 'Have pallets you no longer need? Partner suppliers can assess them for reuse, repair or recycling. Reusing a pallet avoids building a new one.',
+                  description: 'Have pallets you no longer need? Our team can assess them for reuse, repair or recycling. Reusing a pallet avoids building a new one.',
                   features: ['Reuse where possible', 'Repair and refurbishment', 'Material recycling', 'Pickup where available'],
                   icon: '♻️',
                   link: '/services/recycling'
@@ -309,14 +358,14 @@ export default function Home() {
                 },
                 {
                   title: 'Transportation & Pickup',
-                  description: 'Partner suppliers can arrange delivery or pickup. We take requests from across the US; availability depends on partner suppliers.',
+                  description: 'Our team can arrange delivery or pickup. We take requests from across the US; availability depends on our team.',
                   features: ['Delivery where available', 'Pickup where available', 'Truckload or smaller lots', 'Timing set with your supplier'],
                   icon: '🚚',
                   link: '/services/transportation'
                 },
                 {
                   title: 'Pallet Repair & Disposal',
-                  description: 'Damaged or unwanted pallets can be quoted for repair or disposal through partner suppliers, depending on condition and location.',
+                  description: 'Damaged or unwanted pallets can be quoted for repair or disposal across the United States, depending on condition and location.',
                   features: ['Repair of damaged pallets', 'Removal of unwanted pallets', 'Mixed lots considered', 'Pricing by quote'],
                   icon: '🔧',
                   link: '/services/repair'
@@ -379,7 +428,7 @@ export default function Home() {
               {[
                 {
                   industry: 'Food & Beverage',
-                  description: 'Many food and drink operations look at hygiene, moisture and fit. Tell partner suppliers your requirements and confirm any standards with them.',
+                  description: 'Many food and drink operations look at hygiene, moisture and fit. Tell our team your requirements and confirm any standards with them.',
                   solutions: ['Plastic pallets for easy washing', 'Heat-treated wood options', 'Custom sizing for products', 'Check your own food-safety rules'],
                   icon: '🍎'
                 },
@@ -463,11 +512,11 @@ export default function Home() {
               Send a Free, No-Obligation Quote Request
             </h2>
             <p className="text-center text-gray-600 mb-4 text-lg">
-              Fill out the form below and we will pass your request to partner suppliers in our network
+              Fill out the form below and we will pass your request to our team
             </p>
             <p className="text-center text-gray-500 mb-12">
               Whether you need a few pallets or a truckload, or have pallets to sell or clear out, include
-              the type, quantity and location. A partner supplier follows up with pricing and availability.
+              the type, quantity and location. Our team follows up with pricing and availability.
             </p>
             <ContactForm productType="General Inquiry" />
           </motion.div>
@@ -487,7 +536,7 @@ export default function Home() {
               Pallet Types You Can Request
             </motion.h2>
             <p className="text-center text-gray-600 mb-16 max-w-3xl mx-auto text-lg">
-              From standard wood pallets to custom builds, these are the main types partner suppliers
+              From standard wood pallets to custom builds, these are the main types our team
               can quote. Availability depends on your location and the supplier.
             </p>
 
@@ -513,7 +562,7 @@ export default function Home() {
                 },
                 {
                   title: 'Custom Pallets',
-                  description: 'Pallets built to your dimensions where a partner supplier can make them. Share your load and handling details.',
+                  description: 'Pallets built to your dimensions where our team can make them. Share your load and handling details.',
                   specs: ['Non-standard dimensions', 'Choice of materials', 'Load details help', 'Availability varies'],
                   icon: '🎨'
                 },
@@ -525,7 +574,7 @@ export default function Home() {
                 },
                 {
                   title: 'Pallet Accessories',
-                  description: 'Related items such as collars, corner protectors, strapping, covers and slip sheets, where partner suppliers carry them.',
+                  description: 'Related items such as collars, corner protectors, strapping, covers and slip sheets, where our team carry them.',
                   specs: ['Pallet collars', 'Protection materials', 'Securing supplies', 'Availability varies'],
                   icon: '🔧'
                 }
@@ -587,20 +636,20 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
               {[
                 {
-                  title: 'One Request, Partner Suppliers',
-                  description: 'Instead of searching for suppliers one by one, send one request. We pass it to partner suppliers in our network who may be able to help.',
+                  title: 'One Request, Our Team',
+                  description: 'Instead of searching for suppliers one by one, send one request. We pass it to our team who may be able to help.',
                   benefits: [
                     'One form to fill out',
                     'Buying or selling',
                     'New, used or custom',
-                    'Partner suppliers follow up',
+                    'Our team follow up',
                     'Free to ask'
                   ],
                   icon: '📦'
                 },
                 {
                   title: 'Requests From Across the US',
-                  description: 'We take requests from across the US. Availability depends on partner suppliers and on your location.',
+                  description: 'We take requests from across the US. Availability depends on current inventory and your location.',
                   benefits: [
                     'Requests from any US state',
                     'Delivery where available',
@@ -612,9 +661,9 @@ export default function Home() {
                 },
                 {
                   title: 'Pricing by Quote',
-                  description: 'Pallet prices depend on type, grade, quantity, location and the market, so there is no price list here. Partner suppliers quote your actual request.',
+                  description: 'Pallet prices depend on type, grade, quantity, location and the market, so there is no price list here. Our team quote your actual request.',
                   benefits: [
-                    'Quote from partner suppliers',
+                    'Quote from USA Pallet Solution',
                     'Based on your request',
                     'Free, no-obligation request',
                     'Compare before you commit',
@@ -636,7 +685,7 @@ export default function Home() {
                 },
                 {
                   title: 'Reuse and Recycling',
-                  description: 'Reusing a pallet avoids building a new one, and a damaged pallet can often be repaired. Partner suppliers can advise on what can be reused.',
+                  description: 'Reusing a pallet avoids building a new one, and a damaged pallet can often be repaired. Our team can advise on what can be reused.',
                   benefits: [
                     'Used pallets to reuse',
                     'Repair where practical',
@@ -654,7 +703,7 @@ export default function Home() {
                     'Email for general questions',
                     'No account needed',
                     'No obligation',
-                    'Partner suppliers follow up'
+                    'Our team follow up'
                   ],
                   icon: '👥'
                 }
@@ -737,7 +786,7 @@ export default function Home() {
             </p>
             <p className="text-lg mb-8 text-white/80 leading-relaxed">
               Whether you run a small business or a large operation, the process is the same: tell us what
-              you need, and we pass your request to partner suppliers in our network. A partner supplier
+              you need, and we pass your request to our team. Our team
               follows up with pricing and availability.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">

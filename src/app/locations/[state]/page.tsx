@@ -48,7 +48,7 @@ export default async function StatePage({ params }: Props) {
               {state.description}
             </p>
             <p className="text-lg text-gray-600 max-w-3xl">
-              Requests from {state.name} go to partner suppliers in our network. Availability depends on partner suppliers.
+              Requests from {state.name} go to our team. Availability depends on current inventory and your location.
             </p>
           </div>
         </div>
@@ -80,12 +80,12 @@ export default async function StatePage({ params }: Props) {
               <div className="bg-white p-8 rounded-2xl soft-shadow text-center">
                 <div className="text-5xl mb-4">📨</div>
                 <h3 className="text-2xl font-bold text-secondary-600 mb-2">We Pass It On</h3>
-                <p className="text-gray-600">Your request goes to partner suppliers in our network</p>
+                <p className="text-gray-600">Your request goes to our team</p>
               </div>
               <div className="bg-white p-8 rounded-2xl soft-shadow text-center">
                 <div className="text-5xl mb-4">🤝</div>
                 <h3 className="text-2xl font-bold text-primary-600 mb-2">A Supplier Follows Up</h3>
-                <p className="text-gray-600">A partner supplier follows up with a quote if available</p>
+                <p className="text-gray-600">Our team follows up with a quote if available</p>
               </div>
             </div>
 
@@ -119,17 +119,17 @@ export default async function StatePage({ params }: Props) {
               <div className="bg-white p-8 rounded-2xl soft-shadow">
                 <div className="space-y-6 text-gray-700 leading-relaxed">
                   <p>
-                    USA Pallet Solution is a referral service. We do not stock or deliver pallets ourselves. When you
-                    send a request from {state.name}, we pass it to partner suppliers in our network, who quote and
+                    USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
+                    send a request from {state.name}, we pass it to our team, who quote and
                     fulfill the work directly.
                   </p>
                   <p>
                     Whether you are in a metropolitan area or a more remote part of {state.name}, the details in your
                     request help: pallet size, quantity, material, load weight and your location. Availability and
-                    pricing depend on partner suppliers.
+                    pricing depend on our team.
                   </p>
                   <p>
-                    Requests from {state.name} can cover the following, through partner suppliers:
+                    Requests from {state.name} can cover the following, across the United States:
                   </p>
                   <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
                     {[
@@ -215,8 +215,8 @@ export default async function StatePage({ params }: Props) {
                 Ready to Get Started in {state.name}?
               </h2>
               <p className="text-xl text-gray-600 mb-8">
-                Send a free, no-obligation quote request from {state.name} and a partner supplier follows up.
-                Availability depends on partner suppliers.
+                Send a free, no-obligation quote request from {state.name} and our team follows up.
+                Availability depends on current inventory and your location.
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link

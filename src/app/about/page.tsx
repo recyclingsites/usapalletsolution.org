@@ -20,7 +20,7 @@ export default function AboutPage() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-gray-800">About USA Pallet Solution</h1>
             <p className="text-xl text-gray-600 max-w-3xl">
-              A referral service that matches pallet buyers and sellers across the US with partner suppliers. Availability depends on partner suppliers.
+              New and recycled wood, plastic, metal, and export pallets, surplus pallet buyback, repair, and pallet recycling across the United States.
             </p>
           </motion.div>
         </div>
@@ -45,22 +45,20 @@ export default function AboutPage() {
               viewport={{ once: true }}
               className="mb-16"
             >
-              <h2 className="text-4xl font-bold mb-6 text-primary-600">What the Service Does</h2>
+              <h2 className="text-4xl font-bold mb-6 text-primary-600">What We Do</h2>
               <div className="space-y-6 text-gray-700 text-lg leading-relaxed">
                 <p>
-                  USA Pallet Solution matches people who need pallets, or have pallets to sell or clear out, with partner
-                  suppliers in our network. You send one free, no-obligation quote request, and we pass it to partner
-                  suppliers who may be able to help.
+                  USA Pallet Solution supplies Grade A, Grade B, and new 48x40 GMA wood pallets,
+                  plastic and metal pallets, custom sizes, and ISPM-15 export pallets to warehouses,
+                  manufacturers, and distributors across the United States.
                 </p>
                 <p>
-                  We are a referral service, not a pallet company. We do not own pallets, yards or trucks. Partner suppliers
-                  quote your request and do the work, including buying, selling, recycling, repair, disposal, pickup and
-                  delivery. Pricing, terms and timing come from the partner supplier, and you confirm them directly with
-                  that supplier.
+                  We also handle surplus pallet buyback, pallet repair, commercial pallet recycling,
+                  and scheduled dock pickup and delivery—all through one simple quote request.
                 </p>
-                <p>
-                  We take requests from across the US. Availability depends on partner suppliers, so what can be arranged
-                  varies by location, pallet type and quantity.
+                <p className="text-gray-500 text-base">
+                  USA Pallet Solution works with local pallet yards across the United States to
+                  fulfill pickup, delivery, and recycling orders.
                 </p>
               </div>
             </motion.div>
@@ -82,18 +80,18 @@ export default function AboutPage() {
                   },
                   {
                     step: '2',
-                    title: 'We Pass It to Partner Suppliers',
-                    description: 'Your request goes to partner suppliers in our network. Which supplier can help depends on your location and on what you asked for.'
+                    title: 'We Pass It to Our Team',
+                    description: 'Your request goes to our team. Which supplier can help depends on your location and on what you asked for.'
                   },
                   {
                     step: '3',
-                    title: 'A Partner Supplier Follows Up',
-                    description: 'A partner supplier follows up about pricing, availability and any questions. We do not publish prices, because pallet pricing depends on type, grade, quantity, location and the market at the time.'
+                    title: 'Receive Your Quote',
+                    description: 'Our team follows up about pricing, availability and any questions. We do not publish prices, because pallet pricing depends on type, grade, quantity, location and the market at the time.'
                   },
                   {
                     step: '4',
                     title: 'You Decide',
-                    description: 'The request is free and carries no obligation. If the quote suits you, you arrange the order, pickup or delivery directly with the partner supplier.'
+                    description: 'The request is free and carries no obligation. If the quote suits you, you arrange the order, pickup or delivery directly with our team.'
                   },
                 ].map((item, index) => (
                   <motion.div
@@ -128,7 +126,7 @@ export default function AboutPage() {
               <h2 className="text-4xl font-bold mb-6 text-gray-800">What Pallet Grades Mean</h2>
               <p className="text-gray-700 text-lg leading-relaxed mb-8">
                 Used pallet grades are common trade terms, not one formal standard, so exact definitions vary between
-                suppliers. These are the usual meanings. Confirm what a grade means with your partner supplier before you order.
+                suppliers. These are the usual meanings. Confirm what a grade means with our team before you order.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {[
@@ -191,13 +189,13 @@ export default function AboutPage() {
                   image: '/images/1.jpg',
                   alt: 'Stacks of wood, plastic and metal pallets outside a warehouse',
                   title: 'Pallets to Buy',
-                  description: 'New or used pallets in wood, plastic or metal, quoted by partner suppliers',
+                  description: 'New or used pallets in wood, plastic or metal, quoted by our team',
                 },
                 {
                   image: '/images/4.jpg',
                   alt: 'Mixed wood, plastic and metal pallets in a yard',
                   title: 'Pallets to Sell',
-                  description: 'Surplus or used pallets that partner suppliers may be able to buy or collect',
+                  description: 'Surplus or used pallets that our team may be able to buy or collect',
                 },
                 {
                   image: '/images/7.jpg',
@@ -209,7 +207,7 @@ export default function AboutPage() {
                   image: '/images/5.jpg',
                   alt: 'Worker loading wood pallets into a truck',
                   title: 'Pickup and Delivery',
-                  description: 'Partner suppliers can arrange transport where available',
+                  description: 'Our team can arrange transport where available',
                 },
               ].map((item, index) => (
                 <motion.div

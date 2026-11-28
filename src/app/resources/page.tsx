@@ -112,7 +112,7 @@ export default function ResourcesPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Pallet Resources & Knowledge Center</h1>
             <p className="text-xl md:text-2xl text-gray-700 mb-8 max-w-4xl">
-              Practical guidance on choosing, handling and reusing pallets, plus a glossary of common terms. Use it to plan your next order, then send a quote request to partner suppliers in our network.
+              Practical guidance on choosing, handling and reusing pallets, plus a glossary of common terms. Use it to plan your next order, then send a quote request to our team.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="#articles" className="px-8 py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">
@@ -138,7 +138,7 @@ export default function ResourcesPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Have a Pallet Requirement?</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Send a free, no-obligation quote request. We pass it to partner suppliers in our network, and a partner supplier follows up.
+                Send a free, no-obligation quote request. We pass it to our team, and our team follows up.
               </p>
             </motion.div>
             <ContactForm productType="Resources Inquiry" />
@@ -303,7 +303,7 @@ export default function ResourcesPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Ready to Request Pallets?</h2>
               <p className="text-xl text-gray-600 mb-8">
-                Put this into action. Requests are welcome from across the US; availability depends on partner suppliers, and pricing is by quote.
+                Put this into action. Requests are welcome from across the US; availability depends on our team, and pricing is by quote.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link href="/contact" className="px-10 py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">

@@ -14,8 +14,8 @@ export async function generateMetadata(
   const stateName = getStateBySlug(state)?.name ?? toTitleCase(state)
 
   return {
-    title: `Pallet Services in ${stateName} | Supply, Recycling and Repair Through Partner Suppliers`,
-    description: `Request pallets, recycling, repair or pickup from ${stateName}. Your free, no-obligation request goes to partner suppliers; availability depends on partner suppliers.`,
+    title: `Pallet Services in ${stateName} | Supply, Recycling and Repair Nationwide`,
+    description: `Request pallets, recycling, repair or pickup from ${stateName}. Your free, no-obligation request goes to our team; availability depends on our team.`,
     alternates: { canonical: `/locations/${state}/` },
   }
 }

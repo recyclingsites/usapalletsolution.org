@@ -8,23 +8,23 @@ export default function SellingPage() {
   const faqItems = [
     {
       question: 'What pallet grades can I request?',
-      answer: 'You can request Grade A, Grade B, new builds, heat-treated export pallets and specialty sizes. Availability depends on partner suppliers.',
+      answer: 'You can request Grade A, Grade B, new builds, heat-treated export pallets and specialty sizes. Availability depends on current inventory and your location.',
     },
     {
       question: 'How do I get consistent specifications?',
-      answer: 'State the size, grade and load you need in your request, then confirm the specification and any samples with the partner supplier before you order.',
+      answer: 'State the size, grade and load you need in your request, then confirm the specification and any samples with our team before you order.',
     },
     {
       question: 'Can deliveries be scheduled around my operation?',
-      answer: 'Tell us how often you need pallets in your request. Delivery schedules are agreed with the partner supplier that takes on your order.',
+      answer: 'Tell us how often you need pallets in your request. Delivery schedules are agreed with our team that takes on your order.',
     },
     {
       question: 'How does pricing work for larger orders?',
-      answer: 'Pricing is by quote from partner suppliers. Include your expected order size and how often you will reorder so the quote reflects your actual volume.',
+      answer: 'Pricing is by quote from USA Pallet Solution. Include your expected order size and how often you will reorder so the quote reflects your actual volume.',
     },
     {
       question: 'Can I request pallets for several locations?',
-      answer: 'Yes. List each location in your request. Availability depends on partner suppliers near each site.',
+      answer: 'Yes. List each location in your request. Availability depends on current inventory and your location.',
     },
   ]
 
@@ -54,7 +54,7 @@ export default function SellingPage() {
               <span className="text-gray-700">Pallet Selling</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Buy Quality Pallets</h1>
-            <p className="text-xl text-gray-700 max-w-3xl">Need new or refurbished pallets? Tell us what you need and we pass your request to partner suppliers. Requests are welcome from across the US; availability depends on partner suppliers.</p>
+            <p className="text-xl text-gray-700 max-w-3xl">Need new or refurbished pallets? Tell us what you need and we pass your request to our team. Requests are welcome from across the US; availability depends on our team.</p>
           </motion.div>
         </div>
       </section>
@@ -65,16 +65,16 @@ export default function SellingPage() {
             <h2 className="text-4xl font-bold mb-8 text-primary-600">Find a Pallet Supplier</h2>
             <div className="prose prose-lg max-w-none text-gray-700">
               <p className="mb-6 leading-relaxed">
-                USA Pallet Solution is a referral service, not a pallet stockist. You send a free, no-obligation quote request, we pass it to partner suppliers in our network, and a partner supplier follows up with a quote. Orders, from a small purchase to a repeat supply, are fulfilled by the partner supplier.
+                USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
               </p>
               <p className="mb-6 leading-relaxed">
                 You can request new wooden pallets, refurbished Grade A pallets, plastic pallets, metal pallets, custom-sized pallets and pallets for specific uses. Pallets carry your product through the supply chain, and an unsuitable pallet can lead to product damage, injuries and delays, so it pays to confirm the grade and specification with the supplier before ordering.
               </p>
               <p className="mb-6 leading-relaxed">
-                The right pallet depends on your load weight, racking, warehouse space, shipping destination and budget. Include those details in your request so a partner supplier can respond with something suitable. If you are shipping overseas, say so, because wood packaging for many destinations must meet ISPM 15. Check current regulations for your destination.
+                The right pallet depends on your load weight, racking, warehouse space, shipping destination and budget. Include those details in your request so our team can respond with something suitable. If you are shipping overseas, say so, because wood packaging for many destinations must meet ISPM 15. Check current regulations for your destination.
               </p>
               <p className="mb-6 leading-relaxed">
-                Delivery is arranged by the partner supplier and depends on your location, order size and the supplier. Larger orders usually move as a full truckload, and smaller orders can move as less-than-truckload freight. Confirm timing, unloading needs and any delivery charges when a partner supplier follows up.
+                Delivery is arranged by our team and depends on your location, order size and the supplier. Larger orders usually move as a full truckload, and smaller orders can move as less-than-truckload freight. Confirm timing, unloading needs and any delivery charges when our team follows up.
               </p>
             </div>
           </motion.div>
@@ -102,7 +102,7 @@ export default function SellingPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-16">
             <h2 className="text-4xl font-bold mb-4 text-center text-primary-600">Pallet Types You Can Request</h2>
             <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
-              From standard GMA pallets to custom builds, these are common pallet types to ask for. Availability and pricing come from partner suppliers.
+              From standard GMA pallets to custom builds, these are common pallet types to ask for. Availability and pricing come from USA Pallet Solution.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
@@ -209,22 +209,22 @@ export default function SellingPage() {
               {
                 icon: '📋',
                 title: 'One Simple Request',
-                description: 'Describe the pallets you need once. We pass your request to partner suppliers in our network, so you do not have to contact suppliers one at a time.'
+                description: 'Describe the pallets you need once. We pass your request to our team, so you do not have to contact suppliers one at a time.'
               },
               {
                 icon: '🚚',
-                title: 'Delivery Through Partner Suppliers',
-                description: 'Partner suppliers can arrange delivery. Timing depends on your location, the order and the supplier, and is agreed when you order.'
+                title: 'Delivery Nationwide',
+                description: 'Our team can arrange delivery. Timing depends on your location, the order and the supplier, and is agreed when you order.'
               },
               {
                 icon: '💰',
                 title: 'Pricing by Quote',
-                description: 'Pricing comes from partner suppliers as a quote based on your request, so you can review it before deciding.'
+                description: 'Pricing comes from USA Pallet Solution as a quote based on your request, so you can review it before deciding.'
               },
               {
                 icon: '✓',
                 title: 'Free, No Obligation',
-                description: 'Sending a quote request is free, and you are not committed to anything until you agree terms with a partner supplier.'
+                description: 'Sending a quote request is free, and you are not committed to anything until you agree terms with our team.'
               },
               {
                 icon: '♻️',
@@ -234,7 +234,7 @@ export default function SellingPage() {
               {
                 icon: '📏',
                 title: 'Custom Sizes',
-                description: 'Include your dimensions and load requirements in your request. Custom builds depend on partner suppliers.'
+                description: 'Include your dimensions and load requirements in your request. Custom builds depend on our team.'
               },
             ].map((benefit, index) => (
               <motion.div
@@ -328,7 +328,7 @@ export default function SellingPage() {
           >
             <h3 className="text-2xl font-bold text-primary-600 mb-4">Need a Custom Quote?</h3>
             <p className="text-gray-600 mb-6">
-              Large orders, special requirements or repeat supply? Send the details through the form and we will pass your request to partner suppliers.
+              Large orders, special requirements or repeat supply? Send the details through the form and we will pass your request to our team.
             </p>
             <Link
               href="#contact-form"
@@ -358,21 +358,21 @@ export default function SellingPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {[
               {
-                title: 'Delivery by Partner Supplier',
+                title: 'Scheduled Delivery',
                 description: 'The usual option for most orders',
-                features: ['Arranged by the partner supplier', 'Timing agreed when you order', 'Depends on your location', 'Delivery cost included in the quote or stated separately'],
+                features: ['Arranged by our team', 'Timing agreed when you order', 'Depends on your location', 'Delivery cost included in the quote or stated separately'],
                 icon: '🚚'
               },
               {
                 title: 'Customer Pickup',
                 description: 'An option if you have your own transport',
-                features: ['Ask the partner supplier if it is offered', 'Collection point set by the supplier', 'Confirm loading arrangements', 'Depends on the supplier'],
+                features: ['Ask our team if it is offered', 'Collection point set by the supplier', 'Confirm loading arrangements', 'Depends on the supplier'],
                 icon: '🏷️'
               },
               {
                 title: 'Repeat Deliveries',
                 description: 'For operations with a regular pallet need',
-                features: ['Mention it in your request', 'Agreed with the partner supplier', 'Share your expected quantities', 'Depends on the supplier'],
+                features: ['Mention it in your request', 'Agreed with our team', 'Share your expected quantities', 'Depends on the supplier'],
                 icon: '📆'
               },
             ].map((option, index) => (
@@ -429,7 +429,7 @@ export default function SellingPage() {
               </div>
             </div>
             <p className="text-sm text-gray-600 mt-6 text-center">
-              Delivery costs come from partner suppliers as part of your quote.
+              Delivery costs come from USA Pallet Solution as part of your quote.
             </p>
           </motion.div>
         </div>
@@ -450,31 +450,31 @@ export default function SellingPage() {
             {[
               {
                 question: 'What is the minimum order quantity?',
-                answer: 'USA Pallet Solution sets no minimum for a request. Partner suppliers may have their own minimums, and delivery can make very small orders cost more per pallet.'
+                answer: 'USA Pallet Solution sets no minimum for a request. Our team may have their own minimums, and delivery can make very small orders cost more per pallet.'
               },
               {
                 question: 'Can I collect pallets myself?',
-                answer: 'Some partner suppliers may allow it. Mention it in your request and confirm the details when a partner supplier follows up.'
+                answer: 'Some our team may allow it. Mention it in your request and confirm the details when our team follows up.'
               },
               {
                 question: 'What payment methods are accepted?',
-                answer: 'USA Pallet Solution does not take payment. Payment methods are set by the partner supplier you order from.'
+                answer: 'USA Pallet Solution does not take payment. Payment methods are set by our team you order from.'
               },
               {
                 question: 'Can I inspect pallets before purchasing?',
-                answer: 'Ask the partner supplier that follows up. For larger orders, it is sensible to request samples or photos before committing.'
+                answer: 'Ask our team that follows up. For larger orders, it is sensible to request samples or photos before committing.'
               },
               {
                 question: 'What if pallets arrive damaged?',
-                answer: 'Your order is with the partner supplier, so raise it with that supplier. Photograph the damage and note it with the carrier at delivery.'
+                answer: 'Your order is with our team, so raise it with that supplier. Photograph the damage and note it with the carrier at delivery.'
               },
               {
                 question: 'Are pallets available for international shipping?',
-                answer: 'You can request heat-treated pallets with the ISPM 15 IPPC mark. Requirements vary by destination, so check current regulations and confirm the marking with the partner supplier.'
+                answer: 'You can request heat-treated pallets with the ISPM 15 IPPC mark. Requirements vary by destination, so check current regulations and confirm the marking with our team.'
               },
               {
                 question: 'What is the return policy?',
-                answer: 'Returns are handled by the partner supplier you order from, so confirm its terms before ordering.'
+                answer: 'Returns are handled by our team you order from, so confirm its terms before ordering.'
               },
             ].map((faq, index) => (
               <motion.div
@@ -531,7 +531,7 @@ export default function SellingPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-white">Ready to Order Pallets?</h2>
             <p className="text-xl text-white/90 mb-8">
-              Send a free, no-obligation quote request and we will pass it to partner suppliers in our network.
+              Send a free, no-obligation quote request and we will pass it to our team.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

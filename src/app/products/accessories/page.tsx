@@ -16,7 +16,7 @@ export default function AccessoriesPage() {
               <span className="text-gray-300">Accessories</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-glow">Pallet Accessories</h1>
-            <p className="text-xl text-gray-300 max-w-3xl">Common accessories for securing and protecting palletized loads, available through partner suppliers in our network. Availability depends on partner suppliers, and pricing is by quote.</p>
+            <p className="text-xl text-gray-300 max-w-3xl">Common accessories for securing and protecting palletized loads, available across the United States. Availability depends on current inventory and your location.</p>
           </motion.div>
         </div>
       </section>

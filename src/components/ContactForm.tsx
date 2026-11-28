@@ -280,12 +280,23 @@ export function ContactForm({ productType = '', className = '', compact = false 
       if (!submissionId.current) submissionId.current = newSubmissionId()
       const sourceUrl = typeof window !== 'undefined' ? window.location.href : ''
       const ga = gaClientId()
+      const ph =
+        typeof window !== 'undefined'
+          ? (window as unknown as {
+              posthog?: {
+                get_distinct_id?: () => string
+                capture?: (event: string, props: Record<string, unknown>) => void
+              }
+            }).posthog
+          : undefined
+      const posthogId = ph?.get_distinct_id?.()
 
       const response = await postLead(
         JSON.stringify({
           ...attribution.current,
           _1db_current_page: sourceUrl,
           ...(ga ? { _1db_ga_client_id: ga } : {}),
+          ...(posthogId ? { _1db_posthog_distinct_id: posthogId } : {}),
           submission_id: submissionId.current,
           firstName: formData.firstName,
           lastName: formData.lastName,
@@ -324,6 +335,14 @@ export function ContactForm({ productType = '', className = '', compact = false 
         throw new Error(data.fields?.submission_id || data.error || 'Something went wrong. Please try again.')
       }
 
+      try {
+        ph?.capture?.('lead_submitted', {
+          submission_id: submissionId.current,
+          form_slug: 'usapalletsolution-org-contact',
+        })
+      } catch {
+        // analytics must never break the form
+      }
       setSuccess(true)
       setFormData(emptyForm())
       setValidationErrors({})
@@ -355,7 +374,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
         </div>
         <h3 className="text-2xl font-bold text-primary-600 mb-2">Thank You!</h3>
         <p className="text-gray-700">
-          Your request has been received. A partner supplier will follow up about it.
+          Your request has been received. Our team will follow up about it.
         </p>
       </motion.div>
     )
@@ -787,7 +806,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
           {touched.message && validationErrors.message ? (
             <p className="mt-1 text-sm text-red-600">{validationErrors.message}</p>
           ) : (
-            <p className="mt-1 text-xs text-gray-500">Optional: anything that helps a partner supplier prepare your quote</p>
+            <p className="mt-1 text-xs text-gray-500">Optional: anything that helps our team prepare your quote</p>
           )}
         </div>
 
@@ -817,7 +836,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
           </svg>
           <div className="text-sm text-blue-800">
             <p className="font-semibold mb-1">Free, no-obligation quote request</p>
-            <p>A partner supplier in our network follows up about your request. Pricing is by quote.</p>
+            <p>Our team follows up about your request. Pricing is by quote.</p>
           </div>
         </div>
       </div>
@@ -846,7 +865,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
 
       {!compact && (
         <p className="mt-4 text-center text-xs text-gray-500">
-          Fields marked with <span className="text-red-500">*</span> are required. Your request is shared with partner suppliers to prepare a quote. See our <a href="/privacy-policy/" className="underline">Privacy Policy</a>.
+          Fields marked with <span className="text-red-500">*</span> are required. USA Pallet Solution works with local pallet yards across the United States to fulfill pickup, delivery, and recycling orders. See our <a href="/privacy-policy/" className="underline">Privacy Policy</a>.
         </p>
       )}
     </form>

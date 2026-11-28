@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Pallet Transportation | Pickup and Delivery Through Partner Suppliers',
-  description: 'Need pallets moved? Send a free, no-obligation quote request for pickup or delivery and we pass it to partner suppliers. Availability depends on partner suppliers.',
+  title: 'Pallet Transportation | Pickup and Delivery Nationwide',
+  description: 'Need pallets moved? Send a free, no-obligation quote request for pickup or delivery and we pass it to our team. Availability depends on current inventory and your location.',
   alternates: { canonical: '/services/transportation/' },
 }
 
