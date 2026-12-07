@@ -8,7 +8,7 @@ export default function BuyingPage() {
   const faqItems = [
     {
       question: 'What pallet conditions can I offer for sale?',
-      answer: 'You can send a request for Grade A and B pallets, broken pallets for parts and mixed lots. Whether our team buys them depends on the pallets and your location.',
+      answer: 'You can send a request for Grade A and B pallets, broken pallets for parts and mixed lots. Whether we buy them depends on the pallets and your location.',
     },
     {
       question: 'How is pricing determined?',
@@ -16,15 +16,15 @@ export default function BuyingPage() {
     },
     {
       question: 'Can pallets be picked up on-site?',
-      answer: 'Our team can arrange pickup where it is available. Pickup details and any charges are agreed with our team.',
+      answer: 'We can arrange pickup where it is available. Pickup details and any charges are agreed with you in the quote.',
     },
     {
       question: 'How and when would I get paid?',
-      answer: 'USA Pallet Solution does not buy pallets or handle payment. If our team buys your pallets, payment is agreed directly with that supplier.',
+      answer: 'If we buy your pallets, payment is agreed with you in the offer before pickup.',
     },
     {
       question: 'Can I sell pallets on a recurring basis?',
-      answer: 'Mention it in your request. If you have a regular flow of surplus pallets, our team can tell you whether repeat pickups are possible.',
+      answer: 'Mention it in your request. If you have a regular flow of surplus pallets, we can tell you whether repeat pickups are possible.',
     },
   ]
 
@@ -54,7 +54,7 @@ export default function BuyingPage() {
               <span className="text-gray-700">Pallet Buying</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Sell Your Used Pallets</h1>
-            <p className="text-xl text-gray-700 max-w-3xl">Have surplus pallets? Tell us what you have and we pass your request to our team, who may buy them. Requests are welcome from across the US; availability depends on our team.</p>
+            <p className="text-xl text-gray-700 max-w-3xl">Have surplus pallets? Tell us what you have and we may buy it. Requests are welcome from across the US; availability depends on current inventory and your location.</p>
           </motion.div>
         </div>
       </section>
@@ -68,13 +68,13 @@ export default function BuyingPage() {
                 USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
               </p>
               <p className="mb-6 leading-relaxed">
-                Requests can cover pallets of many types, sizes and conditions, from clean Grade A pallets to damaged units suited only to parts or recycling. Our team decide what they can take, so the more detail you give about type, size, quantity and condition, the more useful the response is likely to be.
+                Requests can cover pallets of many types, sizes and conditions, from clean Grade A pallets to damaged units suited only to parts or recycling. We decide what we can take, so the more detail you give about type, size, quantity and condition, the more useful the response is likely to be.
               </p>
               <p className="mb-6 leading-relaxed">
-                Used pallet values change with supply, demand, material costs and region, so any price comes as a quote from our team. A standard size in good condition near a buyer is usually easier to place than a mixed lot of unusual sizes far from one.
+                Used pallet values change with supply, demand, material costs and region, so any price comes as a quote from us. A standard size in good condition near a buyer is usually easier to place than a mixed lot of unusual sizes far from one.
               </p>
               <p className="mb-6 leading-relaxed">
-                If pallets build up regularly at your site, say so in your request. Our team can tell you whether repeat pickups are possible in your area. Selling used pallets also keeps them in use, and reusing a pallet avoids building a new one.
+                If pallets build up regularly at your site, say so in your request. We can tell you whether repeat pickups are possible in your area. Selling used pallets also keeps them in use, and reusing a pallet avoids building a new one.
               </p>
             </div>
           </motion.div>
@@ -102,7 +102,7 @@ export default function BuyingPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-16">
             <h2 className="text-4xl font-bold mb-4 text-center text-primary-600">Types of Pallets You Can Offer</h2>
             <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
-              Our team may buy a range of pallets depending on material, size and condition. Pricing is by quote from USA Pallet Solution.
+              We may buy a range of pallets depending on material, size and condition. Pricing is by quote from USA Pallet Solution.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
@@ -137,7 +137,7 @@ export default function BuyingPage() {
               className="mt-12 bg-gradient-to-br from-primary-50 to-secondary-50 p-8 rounded-xl border-2 border-primary-200"
             >
               <p className="text-gray-700 leading-relaxed">
-                <strong className="text-primary-600">Note:</strong> Whether our team buys a given lot, and at what price, depends on condition, quantity, location and local demand. Some lots may not have resale value. Send a request for a quote specific to your pallets.
+                <strong className="text-primary-600">Note:</strong> Whether we buy a given lot, and at what price, depends on condition, quantity, location and local demand. Some lots may not have resale value. Send a request for a quote specific to your pallets.
               </p>
             </motion.div>
           </motion.div>
@@ -157,18 +157,18 @@ export default function BuyingPage() {
                 },
                 {
                   step: '2',
-                  title: 'We Pass Your Request On',
-                  description: 'We pass your request to our team, who decide whether they can take your pallets.',
+                  title: 'We Review Your Request',
+                  description: 'We decide whether we can take your pallets.',
                 },
                 {
                   step: '3',
                   title: 'Receive Your Quote',
-                  description: 'Our team follows up about your request. Any offer is a quote from that supplier, based on your pallets and location.',
+                  description: 'We follow up about your request. Any offer is a quote from us, based on your pallets and location.',
                 },
                 {
                   step: '4',
                   title: 'Arrange Pickup and Payment',
-                  description: 'If you accept, you agree pickup and payment directly with our team.',
+                  description: 'If you accept, we agree pickup and payment with you.',
                 },
               ].map((step, index) => (
                 <motion.div
@@ -198,17 +198,17 @@ export default function BuyingPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <h2 className="text-4xl font-bold mb-4 text-center text-primary-600">Why Send Your Request Here</h2>
             <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
-              One request reaches our team, so you do not have to contact buyers one at a time.
+              One request is all it takes, so you do not have to contact buyers one at a time.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { icon: '📋', title: 'One Form', description: 'Describe your pallets once and we pass your request to our team.' },
+                { icon: '📋', title: 'One Form', description: 'Describe your pallets once and we take it from there.' },
                 { icon: '✓', title: 'No Obligation', description: 'The quote request is free, and you decide whether to accept any offer.' },
-                { icon: '💬', title: 'Pricing by Quote', description: 'Any price comes as a quote from our team, based on your actual pallets.' },
-                { icon: '🚚', title: 'Pickup Options', description: 'Our team can arrange pickup where it is available.' },
+                { icon: '💬', title: 'Pricing by Quote', description: 'Any price comes as a quote from us, based on your actual pallets.' },
+                { icon: '🚚', title: 'Pickup Options', description: 'We can arrange pickup where it is available.' },
                 { icon: '📦', title: 'Small or Large Lots', description: 'Send a request whatever the quantity. Minimums depend on your location and order.' },
                 { icon: '🌍', title: 'Requests From Across the US', description: 'We take requests from across the US. Availability depends on current inventory and your location.' },
-                { icon: '🔨', title: 'Mixed Conditions', description: 'Mention damaged or mixed lots. Some our team can use them for parts or recycling.' },
+                { icon: '🔨', title: 'Mixed Conditions', description: 'Mention damaged or mixed lots. We can often use them for parts or recycling.' },
                 { icon: '♻️', title: 'Keeps Pallets in Use', description: 'Reusing a pallet avoids building a new one.' },
               ].map((benefit, index) => (
                 <motion.div
@@ -275,7 +275,7 @@ export default function BuyingPage() {
               viewport={{ once: true }}
               className="bg-white p-8 rounded-xl border-2 border-primary-200 soft-shadow"
             >
-              <h3 className="text-2xl font-bold text-primary-600 mb-6">What Our Team May Still Consider</h3>
+              <h3 className="text-2xl font-bold text-primary-600 mb-6">What We May Still Consider</h3>
               <ul className="space-y-4">
                 {[
                   'Non-standard or custom sizes',
@@ -338,7 +338,7 @@ export default function BuyingPage() {
             {[
               {
                 question: 'How do I prepare pallets for pickup?',
-                answer: 'Stack them safely in an accessible location, with like sizes together, and make sure a truck can reach the area. Our team can tell you about anything else it needs.'
+                answer: 'Stack them safely in an accessible location, with like sizes together, and make sure a truck can reach the area. We can tell you about anything else we need.'
               },
               {
                 question: 'What information should I include in my request?',
@@ -346,27 +346,27 @@ export default function BuyingPage() {
               },
               {
                 question: 'Can I sell pallets that need repairs?',
-                answer: 'You can send a request for them. Some our team may take damaged pallets for repair or recycling, usually at a lower value than intact pallets.'
+                answer: 'You can send a request for them. We may take damaged pallets for repair or recycling, usually at a lower value than intact pallets.'
               },
               {
                 question: 'When would my pallets be picked up?',
-                answer: 'Pickup timing is agreed with our team and depends on your location and its schedule.'
+                answer: 'Pickup timing is agreed with you and depends on your location and our schedule.'
               },
               {
                 question: 'Is there a minimum quantity?',
-                answer: 'USA Pallet Solution sets no minimum for a request. Our team may have their own minimums, and small lots can be harder to place because of transport costs.'
+                answer: 'There is no minimum for a request, but small lots can be harder to place because of transport costs.'
               },
               {
                 question: 'What payment methods are available?',
-                answer: 'Payment is agreed directly with our team that buys your pallets, so ask about it when it follows up.'
+                answer: 'Payment is agreed with you in the offer, so ask about it when we follow up.'
               },
               {
                 question: 'Can I sell pallets from a residential location?',
-                answer: 'You can send a request. Whether our team can help depends on the quantity, the location and access for its vehicle.'
+                answer: 'You can send a request. Whether we can help depends on the quantity, the location and access for our truck.'
               },
               {
                 question: 'What happens to the pallets after they are sold?',
-                answer: 'It depends on our team. Pallets in good condition are commonly inspected, repaired if needed and resold. Damaged pallets are commonly broken down for parts or ground into products such as mulch or biomass fuel.'
+                answer: 'It depends on the pallets. Pallets in good condition are commonly inspected, repaired if needed and resold. Damaged pallets are commonly broken down for parts or ground into products such as mulch or biomass fuel.'
               },
             ].map((faq, index) => (
               <motion.div
@@ -423,7 +423,7 @@ export default function BuyingPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-white">Have Pallets to Sell?</h2>
             <p className="text-xl text-white/90 mb-8">
-              Send a free, no-obligation quote request and we will pass it to our team, who may buy your pallets.
+              Send a free, no-obligation quote request and we may buy your pallets.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

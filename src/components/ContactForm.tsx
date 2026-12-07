@@ -374,7 +374,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
         </div>
         <h3 className="text-2xl font-bold text-primary-600 mb-2">Thank You!</h3>
         <p className="text-gray-700">
-          Your request has been received. Our team will follow up about it.
+          Your request has been received. We will follow up about it.
         </p>
       </motion.div>
     )
@@ -806,7 +806,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
           {touched.message && validationErrors.message ? (
             <p className="mt-1 text-sm text-red-600">{validationErrors.message}</p>
           ) : (
-            <p className="mt-1 text-xs text-gray-500">Optional: anything that helps our team prepare your quote</p>
+            <p className="mt-1 text-xs text-gray-500">Optional: anything that helps us prepare your quote</p>
           )}
         </div>
 
@@ -836,7 +836,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
           </svg>
           <div className="text-sm text-blue-800">
             <p className="font-semibold mb-1">Free, no-obligation quote request</p>
-            <p>Our team follows up about your request. Pricing is by quote.</p>
+            <p>We follow up about your request. Pricing is by quote.</p>
           </div>
         </div>
       </div>
@@ -865,7 +865,7 @@ export function ContactForm({ productType = '', className = '', compact = false 
 
       {!compact && (
         <p className="mt-4 text-center text-xs text-gray-500">
-          Fields marked with <span className="text-red-500">*</span> are required. USA Pallet Solution works with local pallet yards across the United States to fulfill pickup, delivery, and recycling orders. See our <a href="/privacy-policy/" className="underline">Privacy Policy</a>.
+          Fields marked with <span className="text-red-500">*</span> are required. USA Pallet Solution works with a network of local pallet yards across the United States. Pickups, deliveries and payments are handled by the yard that takes your request. See our <a href="/privacy-policy/" className="underline">Privacy Policy</a>.
         </p>
       )}
     </form>

@@ -24,7 +24,7 @@ export default function Home() {
     },
     {
       question: 'What happens after I send a quote request?',
-      answer: 'Our team reviews your specifications and ZIP code and follows up with pricing, current availability, and delivery or pickup scheduling. Requesting a quote is free and carries no obligation.',
+      answer: 'We review your specifications and ZIP code and follow up with pricing, current availability, and delivery or pickup scheduling. Requesting a quote is free and carries no obligation.',
     },
   ]
 
@@ -123,8 +123,8 @@ export default function Home() {
             </p>
             <p className="text-lg text-gray-500 mb-8 max-w-4xl mx-auto leading-relaxed">
               USA Pallet Solution supplies new and recycled 48x40 pallets, buys surplus commercial
-              pallets, and coordinates pallet recycling, repair, and dock pickup across the United
-              States. Send one request for a free, no-obligation quote.
+              pallets, and handles pallet recycling, repair, and dock pickup across the United
+              States. We serve warehouses and manufacturers nationwide. Send one request for a free, no-obligation quote.
             </p>
             <div className="flex flex-wrap gap-4 justify-center mb-8">
               <Link href="/products" className="px-8 py-4 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-semibold transition-all transform hover:scale-105 soft-shadow">
@@ -173,14 +173,14 @@ export default function Home() {
             How a Quote Request Works
           </motion.h2>
           <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto text-lg">
-            We do not stock pallets or run trucks ourselves. We connect your request with our team
-            nationwide, and they handle the quote and the work.
+            We buy, sell, pick up and deliver pallets nationwide. Send one request
+            and we handle the quote and the work.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto mb-12">
             {[
               { number: '1', label: 'Send Your Request', description: 'Pallet type, quantity, condition and location', icon: '📝' },
-              { number: '2', label: 'We Pass It On', description: 'Your request goes to our team', icon: '🤝' },
-              { number: '3', label: 'Get a Follow-Up', description: 'Our team follows up with pricing and availability', icon: '💬' },
+              { number: '2', label: 'We Review It', description: 'We check what we can do for your location', icon: '🤝' },
+              { number: '3', label: 'Get a Follow-Up', description: 'We follow up with pricing and availability', icon: '💬' },
               { number: '4', label: 'Decide', description: 'No obligation; go ahead only if the quote suits you', icon: '✅' },
             ].map((stat, index) => (
               <motion.div
@@ -231,7 +231,7 @@ export default function Home() {
                 {
                   image: '/images/2.jpg',
                   title: 'Stacked Wood Pallets',
-                  description: 'Stacked new or used wood pallets. Mention the size and grade you want so our team can quote the right ones.',
+                  description: 'Stacked new or used wood pallets. Mention the size and grade you want so we can quote the right ones.',
                   badge: 'Wood Pallets',
                   alt: 'Tall stacks of wood pallets in a warehouse'
                 },
@@ -252,7 +252,7 @@ export default function Home() {
                 {
                   image: '/images/5.jpg',
                   title: 'Loading for Delivery',
-                  description: 'Pallets are often moved by the truckload. Our team can arrange pickup or delivery where available.',
+                  description: 'Pallets are often moved by the truckload. We can arrange pickup or delivery where available.',
                   badge: 'Transportation',
                   alt: 'Worker loading wood pallets into a truck'
                 },
@@ -321,8 +321,8 @@ export default function Home() {
                 Pallet Services Nationwide
               </h2>
               <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-                From sourcing and delivery to recycling and disposal, one free request covers it. We pass
-                what you need to our team, who quote and carry out the work.
+                From sourcing and delivery to recycling and disposal, one free request covers it. Tell
+                us what you need and we quote and carry out the work.
               </p>
             </motion.div>
 
@@ -330,21 +330,21 @@ export default function Home() {
               {[
                 {
                   title: 'Pallet Buying & Selling',
-                  description: 'Request new or used pallets, or offer surplus pallets for sale. Our team quote on the type, quantity, condition and location.',
+                  description: 'Request new or used pallets, or offer surplus pallets for sale. We quote on the type, quantity, condition and location.',
                   features: ['New and used pallets', 'Surplus pallets for sale', 'Standard and custom sizes', 'Pricing by quote'],
                   icon: '💰',
                   link: '/services/buying'
                 },
                 {
                   title: 'Custom Pallets',
-                  description: 'Need a size or build that is not standard? Send your dimensions and load details and our team can quote where they are able to build it.',
+                  description: 'Need a size or build that is not standard? Send your dimensions and load details and we can quote where we are able to build it.',
                   features: ['Non-standard sizes', 'Wood, plastic or metal', 'Load details help', 'Availability varies'],
                   icon: '🏭',
                   link: '/products/custom-pallets'
                 },
                 {
                   title: 'Pallet Recycling',
-                  description: 'Have pallets you no longer need? Our team can assess them for reuse, repair or recycling. Reusing a pallet avoids building a new one.',
+                  description: 'Have pallets you no longer need? We can assess them for reuse, repair or recycling. Reusing a pallet avoids building a new one.',
                   features: ['Reuse where possible', 'Repair and refurbishment', 'Material recycling', 'Pickup where available'],
                   icon: '♻️',
                   link: '/services/recycling'
@@ -352,14 +352,14 @@ export default function Home() {
                 {
                   title: 'Export & Heat-Treated Pallets',
                   description: 'Shipping abroad? Ask for ISPM 15 heat-treated pallets, which carry the IPPC mark. Check current regulations for your destination country.',
-                  features: ['ISPM 15 heat treatment', 'IPPC mark', 'Wood packaging rules vary', 'Confirm with your supplier'],
+                  features: ['ISPM 15 heat treatment', 'IPPC mark', 'Wood packaging rules vary', 'Confirm with us'],
                   icon: '🌍',
                   link: '/products/export-pallets'
                 },
                 {
                   title: 'Transportation & Pickup',
-                  description: 'Our team can arrange delivery or pickup. We take requests from across the US; availability depends on our team.',
-                  features: ['Delivery where available', 'Pickup where available', 'Truckload or smaller lots', 'Timing set with your supplier'],
+                  description: 'We can arrange delivery or pickup. We take requests from across the US; availability depends on current inventory and your location.',
+                  features: ['Delivery where available', 'Pickup where available', 'Truckload or smaller lots', 'Timing set with your quote'],
                   icon: '🚚',
                   link: '/services/transportation'
                 },
@@ -428,7 +428,7 @@ export default function Home() {
               {[
                 {
                   industry: 'Food & Beverage',
-                  description: 'Many food and drink operations look at hygiene, moisture and fit. Tell our team your requirements and confirm any standards with them.',
+                  description: 'Many food and drink operations look at hygiene, moisture and fit. Tell us your requirements and confirm any standards with us.',
                   solutions: ['Plastic pallets for easy washing', 'Heat-treated wood options', 'Custom sizing for products', 'Check your own food-safety rules'],
                   icon: '🍎'
                 },
@@ -512,11 +512,11 @@ export default function Home() {
               Send a Free, No-Obligation Quote Request
             </h2>
             <p className="text-center text-gray-600 mb-4 text-lg">
-              Fill out the form below and we will pass your request to our team
+              Fill out the form below and we will quote your request
             </p>
             <p className="text-center text-gray-500 mb-12">
               Whether you need a few pallets or a truckload, or have pallets to sell or clear out, include
-              the type, quantity and location. Our team follows up with pricing and availability.
+              the type, quantity and location. We follow up with pricing and availability.
             </p>
             <ContactForm productType="General Inquiry" />
           </motion.div>
@@ -536,8 +536,8 @@ export default function Home() {
               Pallet Types You Can Request
             </motion.h2>
             <p className="text-center text-gray-600 mb-16 max-w-3xl mx-auto text-lg">
-              From standard wood pallets to custom builds, these are the main types our team
-              can quote. Availability depends on your location and the supplier.
+              From standard wood pallets to custom builds, these are the main types we
+              can quote. Availability depends on your location and current inventory.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -557,12 +557,12 @@ export default function Home() {
                 {
                   title: 'Metal Pallets',
                   description: 'Steel and aluminum pallets for heavy loads and repeated use. Usually the most expensive option.',
-                  specs: ['Heavier loads (confirm with supplier)', 'Does not absorb moisture', 'Suits repeated use', 'Steel or aluminum'],
+                  specs: ['Heavier loads (confirm with us)', 'Does not absorb moisture', 'Suits repeated use', 'Steel or aluminum'],
                   icon: '⚙️'
                 },
                 {
                   title: 'Custom Pallets',
-                  description: 'Pallets built to your dimensions where our team can make them. Share your load and handling details.',
+                  description: 'Pallets built to your dimensions where we can make them. Share your load and handling details.',
                   specs: ['Non-standard dimensions', 'Choice of materials', 'Load details help', 'Availability varies'],
                   icon: '🎨'
                 },
@@ -574,7 +574,7 @@ export default function Home() {
                 },
                 {
                   title: 'Pallet Accessories',
-                  description: 'Related items such as collars, corner protectors, strapping, covers and slip sheets, where our team carry them.',
+                  description: 'Related items such as collars, corner protectors, strapping, covers and slip sheets, where we carry them.',
                   specs: ['Pallet collars', 'Protection materials', 'Securing supplies', 'Availability varies'],
                   icon: '🔧'
                 }
@@ -629,20 +629,20 @@ export default function Home() {
               Why Use USA Pallet Solution
             </motion.h2>
             <p className="text-center text-gray-600 mb-16 max-w-3xl mx-auto text-lg">
-              A single request saves you hunting for a pallet supplier yourself. Here is what you
+              A single request saves you hunting for pallets yourself. Here is what you
               get, and what to expect.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
               {[
                 {
-                  title: 'One Request, Our Team',
-                  description: 'Instead of searching for suppliers one by one, send one request. We pass it to our team who may be able to help.',
+                  title: 'One Request, One Quote',
+                  description: 'Instead of searching one seller after another, send one request and we quote it.',
                   benefits: [
                     'One form to fill out',
                     'Buying or selling',
                     'New, used or custom',
-                    'Our team follow up',
+                    'We follow up',
                     'Free to ask'
                   ],
                   icon: '📦'
@@ -654,26 +654,26 @@ export default function Home() {
                     'Requests from any US state',
                     'Delivery where available',
                     'Pickup where available',
-                    'Timing set with your supplier',
-                    'Your location helps matching'
+                    'Timing set with your quote',
+                    'Your location helps us quote'
                   ],
                   icon: '🚚'
                 },
                 {
                   title: 'Pricing by Quote',
-                  description: 'Pallet prices depend on type, grade, quantity, location and the market, so there is no price list here. Our team quote your actual request.',
+                  description: 'Pallet prices depend on type, grade, quantity, location and the market, so there is no price list here. We quote your actual request.',
                   benefits: [
                     'Quote from USA Pallet Solution',
                     'Based on your request',
                     'Free, no-obligation request',
                     'Compare before you commit',
-                    'Terms set by the supplier'
+                    'Terms set in your quote'
                   ],
                   icon: '💰'
                 },
                 {
                   title: 'Clear Pallet Information',
-                  description: 'Our guides explain sizes, grades and materials in plain language, so you can ask for what you need. Confirm the details with your supplier.',
+                  description: 'Our guides explain sizes, grades and materials in plain language, so you can ask for what you need. Confirm the details with us.',
                   benefits: [
                     'Size guide',
                     'Common grade descriptions',
@@ -685,7 +685,7 @@ export default function Home() {
                 },
                 {
                   title: 'Reuse and Recycling',
-                  description: 'Reusing a pallet avoids building a new one, and a damaged pallet can often be repaired. Our team can advise on what can be reused.',
+                  description: 'Reusing a pallet avoids building a new one, and a damaged pallet can often be repaired. We can advise on what can be reused.',
                   benefits: [
                     'Used pallets to reuse',
                     'Repair where practical',
@@ -703,7 +703,7 @@ export default function Home() {
                     'Email for general questions',
                     'No account needed',
                     'No obligation',
-                    'Our team follow up'
+                    'We follow up'
                   ],
                   icon: '👥'
                 }
@@ -786,8 +786,8 @@ export default function Home() {
             </p>
             <p className="text-lg mb-8 text-white/80 leading-relaxed">
               Whether you run a small business or a large operation, the process is the same: tell us what
-              you need, and we pass your request to our team. Our team
-              follows up with pricing and availability.
+              you need, and we quote it. We
+              follow up with pricing and availability.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Link

@@ -8,54 +8,54 @@ export default function TransportationPage() {
   const detailFaqs = [
     {
       question: 'What information helps with a transportation quote?',
-      answer: 'Include the pickup location (city and ZIP), the delivery location (city and ZIP), the number of pallets, pallet sizes and approximate weight, and your preferred timing. Complete details help our team give you an accurate quote.',
+      answer: 'Include the pickup location (city and ZIP), the delivery location (city and ZIP), the number of pallets, pallet sizes and approximate weight, and your preferred timing. Complete details help us give you an accurate quote.',
     },
     {
       question: 'Can pallets be delivered to residential addresses?',
-      answer: 'Sometimes. Most freight trucks are set up for commercial loading docks, so a residential stop may need a smaller truck or a liftgate. Mention it in your request and our team can tell you what is possible and how it affects the quote.',
+      answer: 'Sometimes. Most freight trucks are set up for commercial loading docks, so a residential stop may need a smaller truck or a liftgate. Mention it in your request and we can tell you what is possible and how it affects the quote.',
     },
     {
       question: 'What happens if pallets are damaged during transport?',
-      answer: 'Inspect pallets on delivery, note any damage on the delivery receipt, take photos, and raise it with the supplier handling your order. Claims follow that supplier or carrier\'s terms, so ask about them before you book.',
+      answer: 'Inspect pallets on delivery, note any damage on the delivery receipt, take photos, and raise it with us. Claims follow the carrier\'s terms, so ask about them before you book.',
     },
     {
       question: 'Can pallets be delivered to locations without loading docks?',
-      answer: 'Often, yes. Liftgates allow ground-level loading and unloading, and some sites use a forklift or pallet jack. Tell us what equipment you have on site so our team can plan for it.',
+      answer: 'Often, yes. Liftgates allow ground-level loading and unloading, and some sites use a forklift or pallet jack. Tell us what equipment you have on site so we can plan for it.',
     },
     {
       question: 'Can I ask for a specific delivery date?',
-      answer: 'Yes. Put your target date in the request. Our team follows up and tells you whether it can be met.',
+      answer: 'Yes. Put your target date in the request. We follow up and tell you whether it can be met.',
     },
     {
       question: 'What are the delivery hours?',
-      answer: 'Hours are set by the supplier or carrier handling your order. Include your receiving hours and any site restrictions so they can be taken into account.',
+      answer: 'Hours are set with the carrier handling your order. Include your receiving hours and any site restrictions so they can be taken into account.',
     },
     {
       question: 'Can I schedule recurring deliveries?',
-      answer: 'You can ask. Describe the quantity and how often you need pallets moved, and our team will say whether a repeating schedule is something it can offer.',
+      answer: 'You can ask. Describe the quantity and how often you need pallets moved, and we will say whether a repeating schedule is something we can offer.',
     },
   ]
 
   const faqItems = [
     {
       question: 'Do you offer nationwide pallet pickup and delivery?',
-      answer: 'We take requests from across the US and pass them to our team. Pickup and delivery are available where our team offer them, so availability depends on your area.',
+      answer: 'We take requests from across the US. Pickup and delivery are available where we offer them, so availability depends on your area.',
     },
     {
       question: 'Can you handle time-sensitive shipments?',
-      answer: 'USA Pallet Solution does not move freight itself. Note your deadline in the request and our team follows up to tell you what is possible.',
+      answer: 'Note your deadline in the request and we follow up to tell you what is possible.',
     },
     {
       question: 'Are loading equipment or trailers available?',
-      answer: 'That depends on our team. Some may be able to arrange a liftgate or a particular trailer type, so list what your site needs in your request.',
+      answer: 'That depends on the load. We can often arrange a liftgate or a particular trailer type, so list what your site needs in your request.',
     },
     {
       question: 'What freight modes are common for pallets?',
-      answer: 'Smaller loads usually move as less-than-truckload (LTL), and larger loads as full truckload (FTL). Our team can suggest what suits your quantity and destination.',
+      answer: 'Smaller loads usually move as less-than-truckload (LTL), and larger loads as full truckload (FTL). We can suggest what suits your quantity and destination.',
     },
     {
       question: 'Who handles the shipment after I send a request?',
-      answer: 'We pass your request to our team. Our team that takes it on quotes the job and arranges the move with you directly.',
+      answer: 'We quote the job and arrange the move with you directly.',
     },
   ]
 
@@ -85,7 +85,7 @@ export default function TransportationPage() {
               <span className="text-gray-700">Transportation</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Pallet Transportation Services</h1>
-            <p className="text-xl text-gray-700 max-w-3xl">Request pallet pickup or delivery across the United States, where offered. We take requests from across the US; availability depends on our team.</p>
+            <p className="text-xl text-gray-700 max-w-3xl">Request pallet pickup or delivery across the United States, where offered. We take requests from across the US; availability depends on current inventory and your location.</p>
           </motion.div>
         </div>
       </section>
@@ -99,10 +99,10 @@ export default function TransportationPage() {
                 USA Pallet Solution supplies new and recycled wood, plastic, and export pallets, buys surplus pallets, and provides pallet recycling and pickup nationwide.
               </p>
               <p className="mb-6 leading-relaxed">
-                Good pallet transport starts with planning. Running out of pallets can hold up a production line or leave a warehouse short, so it helps to send your request with some lead time and to say when the pallets are needed. Our team follows up to discuss what is possible for your route and dates.
+                Good pallet transport starts with planning. Running out of pallets can hold up a production line or leave a warehouse short, so it helps to send your request with some lead time and to say when the pallets are needed. We follow up to discuss what is possible for your route and dates.
               </p>
               <p className="mb-6 leading-relaxed">
-                Site details matter as much as distance. A dock-high facility, a ground-level yard, and a residential address each call for a different truck and unloading plan. Telling our team what you have on site, such as a dock, forklift, or pallet jack, makes for a more accurate quote and fewer surprises on the day.
+                Site details matter as much as distance. A dock-high facility, a ground-level yard, and a residential address each call for a different truck and unloading plan. Telling us what you have on site, such as a dock, forklift, or pallet jack, makes for a more accurate quote and fewer surprises on the day.
               </p>
               <p className="mb-6 leading-relaxed">
                 Pricing is by quote from USA Pallet Solution, because it depends on distance, quantity, weight, and site requirements. Combining pallets with a purchase or a pickup can sometimes make a move more practical, so mention everything you need in one request.
@@ -144,12 +144,12 @@ export default function TransportationPage() {
               {
                 title: 'Pallet Delivery',
                 icon: '📦',
-                description: 'Pallets you buy through our team brought to your site, where offered',
+                description: 'Pallets you buy from us brought to your site, where offered',
                 features: [
                   'New or used pallets',
                   'Local or longer-distance requests',
                   'Dock or liftgate unloading',
-                  'Timing agreed with the supplier',
+                  'Timing agreed with you',
                 ],
               },
               {
@@ -171,7 +171,7 @@ export default function TransportationPage() {
                   'Choose a target date',
                   'Larger planned loads',
                   'Ask about repeat schedules',
-                  'Quoted by our team',
+                  'Quoted by us',
                 ],
               },
             ].map((service, index) => (
@@ -277,7 +277,7 @@ export default function TransportationPage() {
               {
                 icon: '📝',
                 title: 'One Request',
-                description: 'Describe the move once and we pass it to our team',
+                description: 'Describe the move once and we quote it',
               },
               {
                 icon: '🤝',
@@ -287,12 +287,12 @@ export default function TransportationPage() {
               {
                 icon: '💬',
                 title: 'Direct Follow-Up',
-                description: 'Our team follows up with you to discuss the job and the quote',
+                description: 'We follow up with you to discuss the job and the quote',
               },
               {
                 icon: '🌍',
                 title: 'Requests From Across the US',
-                description: 'Send a request from anywhere in the US; availability depends on our team',
+                description: 'Send a request from anywhere in the US; availability depends on current inventory and your location',
               },
             ].map((benefit, index) => (
               <motion.div
@@ -336,7 +336,7 @@ export default function TransportationPage() {
                   { factor: 'Distance', detail: 'How far the pallets need to travel' },
                   { factor: 'Quantity', detail: 'How many pallets are moving' },
                   { factor: 'Size and Weight', detail: 'Pallet dimensions and how heavy the load is' },
-                  { factor: 'Timing', detail: 'How much notice the supplier has' },
+                  { factor: 'Timing', detail: 'How much notice we have' },
                 ].map((item, index) => (
                   <div key={index} className="p-4 bg-gradient-to-br from-primary-50 to-secondary-50 rounded-lg">
                     <div className="font-bold text-primary-600">{item.factor}</div>
@@ -357,7 +357,7 @@ export default function TransportationPage() {
                 {[
                   { mode: 'Less Than Truckload (LTL)', detail: 'Your pallets share trailer space with other freight, which can suit smaller loads' },
                   { mode: 'Full Truckload (FTL)', detail: 'The trailer carries only your load, which can suit larger quantities' },
-                  { mode: 'Not Sure Which Fits', detail: 'Give your quantity and destination and our team can advise' },
+                  { mode: 'Not Sure Which Fits', detail: 'Give your quantity and destination and we can advise' },
                 ].map((item, index) => (
                   <div key={index} className="p-4 bg-gradient-to-br from-primary-50 to-secondary-50 rounded-lg">
                     <div className="font-bold text-primary-600 mb-2">{item.mode}</div>
@@ -463,7 +463,7 @@ export default function TransportationPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-white">Need Pallet Transportation?</h2>
             <p className="text-xl text-white/90 mb-8">
-              Send a free, no-obligation quote request and our team follows up. Availability depends on current inventory and your location.
+              Send a free, no-obligation quote request and we follow up. Availability depends on current inventory and your location.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

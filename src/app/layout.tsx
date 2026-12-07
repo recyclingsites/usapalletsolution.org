@@ -91,7 +91,7 @@ posthog.register({ site: location.hostname.replace(/^www[.]/, '') })`,
             </div>
             <div className="mt-8 pt-8 border-t border-primary-100 text-center text-gray-500 text-sm">
               <p>&copy; {new Date().getFullYear()} USA Pallet Solution. All rights reserved.</p>
-              <p className="mt-2">USA Pallet Solution works with local pallet yards across the United States to fulfill pickup, delivery, and recycling orders.</p>
+              <p className="mt-2">USA Pallet Solution works with a network of local pallet yards across the United States. Pickups, deliveries and payments are handled by the yard that takes your request.</p>
             </div>
           </div>
         </footer>

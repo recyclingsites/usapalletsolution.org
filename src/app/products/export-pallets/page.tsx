@@ -7,23 +7,23 @@ import Link from 'next/link'
 const faqItems = [
   {
     question: 'What does ISPM 15 heat treatment require?',
-    answer: 'Under ISPM 15, solid wood packaging can be heat-treated so that the wood reaches a core temperature of 56 °C for 30 minutes, and the pallet then carries the IPPC mark. Ask our team to confirm treatment and marking on your quote, and check current regulations for your destination.',
+    answer: 'Under ISPM 15, solid wood packaging can be heat-treated so that the wood reaches a core temperature of 56 °C for 30 minutes, and the pallet then carries the IPPC mark. Ask us to confirm treatment and marking on your quote, and check current regulations for your destination.',
   },
   {
     question: 'What sizes of export pallets are available?',
-    answer: 'Common sizes include 48x40 GMA, Euro 1200x800, and 1200x1000 mm. Our team that build to order can review custom dimensions for your container load plan. Availability depends on current inventory and your location.',
+    answer: 'Common sizes include 48x40 GMA, Euro 1200x800, and 1200x1000 mm. We build to order and can review custom dimensions for your container load plan. Availability depends on current inventory and your location.',
   },
   {
     question: 'What documentation is available for overseas shipments?',
-    answer: 'It depends on the supplier, so ask when our team follows up. Your freight forwarder can tell you what your shipment needs, and you should check current regulations for your destination.',
+    answer: 'It depends on the order, so ask when we follow up. Your freight forwarder can tell you what your shipment needs, and you should check current regulations for your destination.',
   },
   {
     question: 'Are plastic or presswood pallets an option for exports?',
-    answer: 'They can be. ISPM 15 applies to solid wood packaging, so plastic pallets and manufactured wood pallets such as presswood generally fall outside it. Check current regulations for your destination, and ask our team what they can offer.',
+    answer: 'They can be. ISPM 15 applies to solid wood packaging, so plastic pallets and manufactured wood pallets such as presswood generally fall outside it. Check current regulations for your destination, and ask us what we can offer.',
   },
   {
     question: 'How long do export pallets take to arrive?',
-    answer: 'Timing depends on the size, quantity, treatment, and supplier. Include your schedule in your quote request, and confirm it with our team who follows up.',
+    answer: 'Timing depends on the size, quantity, and treatment. Include your schedule in your quote request, and confirm it when we follow up.',
   },
 ]
 
@@ -91,8 +91,8 @@ export default function ExportPalletsPage() {
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 Whether you are loading containers for ocean freight or air cargo, pallet size affects how well your load
-                fits. Include your packaging dimensions and route in your quote request, and our team follows up.
-                Requests come from across the US; availability depends on our team, and pricing is by quote.
+                fits. Include your packaging dimensions and route in your quote request, and we follow up.
+                Requests come from across the US; availability depends on current inventory and your location, and pricing is by quote.
               </p>
             </motion.div>
 
@@ -163,7 +163,7 @@ export default function ExportPalletsPage() {
                   'Delivery to a port or consolidation site, where available',
                   'Moisture barrier wraps, edge protection, and strapping',
                   'Custom sizes for your packaging',
-                  'Stenciling or branding, where a supplier offers it',
+                  'Stenciling or branding, where we offer it',
                 ].map((item) => (
                   <div key={item} className="bg-dark-800 p-5 rounded-xl border border-secondary-500/20 text-gray-300">
                     {item}

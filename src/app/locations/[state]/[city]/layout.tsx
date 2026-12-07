@@ -17,7 +17,7 @@ export async function generateMetadata(
 
   return {
     title: `Pallet Services in ${cityName}, ${stateName} | Supply, Recycling and Pickup`,
-    description: `Send a free pallet quote request from ${cityName}, ${stateName} for supply, recycling or pickup. It goes to our team; availability depends on our team.`,
+    description: `Send a free pallet quote request from ${cityName}, ${stateName} for supply, recycling or pickup. Availability depends on current inventory and your location.`,
     alternates: { canonical: `/locations/${state}/${city}/` },
   }
 }

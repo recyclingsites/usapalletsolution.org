@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Pallet Services | Buying, Selling, Recycling and Repair Nationwide',
-  description: 'Request pallet buying, selling, recycling, repair, delivery or disposal across the United States. Requests from across the US; availability depends on our team.',
+  description: 'Request pallet buying, selling, recycling, repair, delivery or disposal across the United States. We take requests from across the US; availability depends on current inventory and your location.',
   alternates: { canonical: '/services/' },
 }
 

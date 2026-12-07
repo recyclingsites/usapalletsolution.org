@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Custom Pallets | Non-Standard Sizes, Materials and Features by Quote',
-  description: 'Send your dimensions, load, and material needs in a free quote request. Our team that build to order can review your specifications.',
+  description: 'Send your dimensions, load, and material needs in a free quote request. We build to order and can review your specifications.',
   alternates: { canonical: '/products/custom-pallets/' },
 }
 

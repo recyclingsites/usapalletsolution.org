@@ -17,7 +17,7 @@ export default function ContactPage() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Contact USA Pallet Solution</h1>
             <p className="text-xl md:text-2xl text-gray-700 mb-8">
-              Send a free, no-obligation quote request and we will pass it to our team. We take requests from across the US; availability depends on our team.
+              Send a free, no-obligation quote request and we will quote it. We take requests from across the US; availability depends on current inventory and your location.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#contact-form" className="px-8 py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">
@@ -74,20 +74,20 @@ export default function ContactPage() {
                 },
                 {
                   step: '2',
-                  title: 'We Pass It On',
-                  description: 'Your request goes to our team.',
+                  title: 'We Review It',
+                  description: 'We read your request and check what we can do for you.',
                   icon: '🤝',
                 },
                 {
                   step: '3',
                   title: 'Receive Your Quote',
-                  description: 'They contact you about pricing, availability and any questions.',
+                  description: 'We contact you about pricing, availability and any questions.',
                   icon: '💬',
                 },
                 {
                   step: '4',
                   title: 'You Decide',
-                  description: 'If the quote suits you, arrange the details directly with the supplier.',
+                  description: 'If the quote suits you, we arrange the details with you.',
                   icon: '✅',
                 },
               ].map((item, index) => (

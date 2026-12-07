@@ -8,23 +8,23 @@ export default function RepairPage() {
   const detailFaqs = [
     {
       question: 'How do I know if my pallets are worth repairing?',
-      answer: 'Generally, if the frame (stringers or blocks) is intact and only deck boards need replacing, repair is worth pricing. Describe the damage in your request and our team can advise whether repair or replacement makes more sense.',
+      answer: 'Generally, if the frame (stringers or blocks) is intact and only deck boards need replacing, repair is worth pricing. Describe the damage in your request and we can advise whether repair or replacement makes more sense.',
     },
     {
       question: 'Who stands behind the repair work?',
-      answer: 'Our team doing the work. Ask about its quality standards and terms when you discuss your quote.',
+      answer: 'We do the work. Ask about our quality standards and terms when you discuss your quote.',
     },
     {
       question: 'What about ISPM 15 pallets that need repair?',
-      answer: 'ISPM 15 is the international standard for wood packaging. Its heat treatment reaches a core temperature of 56 °C for 30 minutes, and treated pallets carry the IPPC mark. A repair can change a pallet\'s export status, so check current regulations and tell our team if the pallets will be exported.',
+      answer: 'ISPM 15 is the international standard for wood packaging. Its heat treatment reaches a core temperature of 56 °C for 30 minutes, and treated pallets carry the IPPC mark. A repair can change a pallet\'s export status, so check current regulations and tell us if the pallets will be exported.',
     },
     {
       question: 'Can plastic or metal pallets be repaired?',
-      answer: 'Wood pallets are the most commonly repaired because individual boards and blocks can be replaced. Plastic and metal pallets are harder to repair in general. Describe yours in your request and our team can tell you whether it is practical.',
+      answer: 'Wood pallets are the most commonly repaired because individual boards and blocks can be replaced. Plastic and metal pallets are harder to repair in general. Describe yours in your request and we can tell you whether it is practical.',
     },
     {
       question: 'Is there a minimum quantity for pickup?',
-      answer: 'Minimums are set based on your location and order. Include your quantity and location in your request and our team that follows up can tell you what applies.',
+      answer: 'Minimums are set based on your location and order. Include your quantity and location in your request and we can tell you what applies when we follow up.',
     },
     {
       question: 'How long do repaired pallets last?',
@@ -32,34 +32,34 @@ export default function RepairPage() {
     },
     {
       question: 'Can repairs match my existing pallet specifications?',
-      answer: 'Ask for it in your request. Give the size, style, and board details of your pallets so our team can tell you whether it can match them, which helps keep pallets compatible with your equipment.',
+      answer: 'Ask for it in your request. Give the size, style, and board details of your pallets so we can tell you whether we can match them, which helps keep pallets compatible with your equipment.',
     },
     {
       question: 'Can repairs be set up on a repeating schedule?',
-      answer: 'You can ask. Describe how many pallets need repair and how often, and our team will say whether a repeating schedule is something it can offer.',
+      answer: 'You can ask. Describe how many pallets need repair and how often, and we will say whether a repeating schedule is something we can offer.',
     },
   ]
 
   const faqItems = [
     {
       question: 'What pallet types can be repaired?',
-      answer: 'Stringer and block pallets are both commonly repaired by replacing boards, stringers, or blocks. What is available depends on our team.',
+      answer: 'Stringer and block pallets are both commonly repaired by replacing boards, stringers, or blocks. What is available depends on current inventory and your location.',
     },
     {
       question: 'Does USA Pallet Solution do the repairs?',
-      answer: 'No. We supply new and recycled pallets, buy surplus pallets, and coordinate pallet recycling nationwide.',
+      answer: 'Yes. We repair damaged pallets, supply new and recycled pallets, buy surplus pallets, and handle pallet recycling nationwide.',
     },
     {
       question: 'How is quality checked after repairs?',
-      answer: 'Repaired pallets are normally inspected and sorted by grade. Ask our team how it checks its work and which grade you can expect.',
+      answer: 'Repaired pallets are normally inspected and sorted by grade. Ask us how we check our work and which grade you can expect.',
     },
     {
       question: 'Can repaired pallets be heat-treated?',
-      answer: 'Some our team may be able to arrange it through an authorized treatment provider. If you need pallets for export, say so in your request.',
+      answer: 'If you need pallets for export, say so in your request and we will quote ISPM 15 heat-treated pallets.',
     },
     {
       question: 'Is there a minimum volume for repairs?',
-      answer: 'That depends on your location and order. Small batches and larger volumes are both welcome as requests, and our team that follows up can tell you what it can take on.',
+      answer: 'That depends on your location and order. Small batches and larger volumes are both welcome as requests, and we can tell you what we can take on when we follow up.',
     },
   ]
 
@@ -106,10 +106,10 @@ export default function RepairPage() {
                 Cost is the usual reason to look at repair. Whether it beats buying replacements depends on the damage, the pallet type, and your quantity, so it is worth comparing both. Pricing is by quote from USA Pallet Solution, and you can ask for repair and replacement options in the same request.
               </p>
               <p className="mb-6 leading-relaxed">
-                There is a resource benefit too. Reusing a pallet avoids building a new one, and repair keeps usable lumber in service for longer. Damaged boards that come off a pallet may be recyclable where our team offers it.
+                There is a resource benefit too. Reusing a pallet avoids building a new one, and repair keeps usable lumber in service for longer. Damaged boards that come off a pallet may be recyclable where we offer it.
               </p>
               <p className="mb-6 leading-relaxed">
-                A good repair request tells our team what they are dealing with: pallet size and style, the kind of damage, how many pallets you have, and where they are. Photos can help when our team follows up, and they make it easier to judge whether repair is the right call.
+                A good repair request tells us what we are dealing with: pallet size and style, the kind of damage, how many pallets you have, and where they are. Photos can help when we follow up, and they make it easier to judge whether repair is the right call.
               </p>
             </div>
           </motion.div>
@@ -148,7 +148,7 @@ export default function RepairPage() {
             viewport={{ once: true }}
             className="text-center text-gray-600 mb-12 max-w-3xl mx-auto"
           >
-            Common repair work, from simple board replacement to fuller rebuilds. What is available depends on our team, and pricing is by quote.
+            Common repair work, from simple board replacement to fuller rebuilds. What is available depends on current inventory and your location, and pricing is by quote.
           </motion.p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -241,7 +241,7 @@ export default function RepairPage() {
                 details: [
                   'Additional stringers or blocks',
                   'Thicker deck boards',
-                  'Confirm load needs with the supplier',
+                  'Confirm load needs with us',
                 ],
               },
             ].map((service, index) => (
@@ -332,11 +332,11 @@ export default function RepairPage() {
               {[
                 {
                   option: 'Have a Deadline',
-                  description: 'Put the date in your request so our team can say whether it works',
+                  description: 'Put the date in your request so we can say whether it works',
                 },
                 {
                   option: 'Flexible Timing',
-                  description: 'Let our team know if your dates can move',
+                  description: 'Let us know if your dates can move',
                 },
                 {
                   option: 'Large Volume',
@@ -433,21 +433,21 @@ export default function RepairPage() {
             {[
               {
                 plan: 'Drop-Off',
-                description: 'Take your pallets to our team, where offered',
+                description: 'Take your pallets to our yard, where offered',
                 icon: '🚗',
                 features: [
                   'Useful for smaller quantities',
-                  'Location shared by the supplier',
+                  'Location shared with your quote',
                   'Pick up when work is done',
                 ],
               },
               {
                 plan: 'Pickup & Delivery',
-                description: 'Our team collects, repairs, and returns your pallets, where offered',
+                description: 'We collect, repair, and return your pallets, where offered',
                 icon: '🚚',
                 features: [
                   'Useful for larger quantities',
-                  'Scheduling agreed with the supplier',
+                  'Scheduling agreed with you',
                   'Tell us your loading setup',
                 ],
               },
@@ -559,7 +559,7 @@ export default function RepairPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-white">Have Pallets That Need Repair?</h2>
             <p className="text-xl text-white/90 mb-8">
-              Send a free, no-obligation quote request and our team follows up. Availability depends on current inventory and your location.
+              Send a free, no-obligation quote request and we follow up. Availability depends on current inventory and your location.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Locations | Pallet Quote Requests From Across the United States',
-  description: 'Find your state and send a free, no-obligation pallet quote request. Requests from across the US go to our team; availability depends on our team.',
+  description: 'Find your state and send a free, no-obligation pallet quote request. We take requests from across the US; availability depends on current inventory and your location.',
   alternates: { canonical: '/locations/' },
 }
 

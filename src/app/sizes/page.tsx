@@ -167,7 +167,7 @@ export default function SizesPage() {
               <h3 className="text-xl font-bold text-secondary-700 mb-3">Reading This Chart:</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-700">
                 <div>
-                  <span className="font-bold">Dimensions:</span> Nominal sizes, with the stringer length first. Actual pallets can vary slightly, so confirm exact measurements with the supplier.
+                  <span className="font-bold">Dimensions:</span> Nominal sizes, with the stringer length first. Actual pallets can vary slightly, so confirm exact measurements with us.
                 </div>
                 <div>
                   <span className="font-bold">Industries:</span> Common associations, not rules. Check what your customers and receiving sites actually require before you order.
@@ -294,7 +294,7 @@ export default function SizesPage() {
             >
               <h3 className="text-2xl font-bold mb-4">Exporting Internationally?</h3>
               <p className="text-lg mb-6 opacity-90">
-                Wood packaging in international trade generally has to meet ISPM 15. Tell us your destination and our team can quote treated and marked pallets in the sizes they carry. Check current requirements for your destination.
+                Wood packaging in international trade generally has to meet ISPM 15. Tell us your destination and we can quote treated and marked pallets in the sizes we carry. Check current requirements for your destination.
               </p>
               <Link href="/products/export-pallets" className="inline-block px-8 py-3 bg-white text-primary-600 font-bold rounded-lg hover:bg-gray-100 transition-colors">
                 Learn About Export Pallets
@@ -316,7 +316,7 @@ export default function SizesPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Need Help Choosing a Size?</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Send a free, no-obligation quote request with your load details. We pass it to our team, and our team follows up. Requests are welcome from across the US; availability depends on our team.
+                Send a free, no-obligation quote request with your load details. We follow up. Requests are welcome from across the US; availability depends on current inventory and your location.
               </p>
             </motion.div>
             <ContactForm productType="Size Guide Inquiry" />
@@ -390,7 +390,7 @@ export default function SizesPage() {
                     'Determine if load will be stored (static) or moved (dynamic)',
                     'Consider racking load if storing pallets on shelves',
                     'Account for load distribution - concentrated vs. evenly distributed',
-                    'Stay under the capacity your supplier gives you, with a margin for safety',
+                    'Stay under the capacity we give you, with a margin for safety',
                   ],
                   tip: 'Overloaded pallets are a major safety hazard and can collapse unexpectedly',
                 },
@@ -477,7 +477,7 @@ export default function SizesPage() {
               Load Capacity by Pallet Size
             </motion.h2>
             <p className="text-gray-600 text-lg mb-12 max-w-3xl">
-              Understanding load capacity helps prevent damage and supports safe handling. Capacity depends on how a pallet is built, not only on its size, so there is no single figure for any footprint. Ask the supplier for the rating of the specific pallet you are quoted.
+              Understanding load capacity helps prevent damage and supports safe handling. Capacity depends on how a pallet is built, not only on its size, so there is no single figure for any footprint. Ask us for the rating of the specific pallet you are quoted.
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
@@ -663,7 +663,7 @@ export default function SizesPage() {
               Custom Pallet Sizes
             </motion.h2>
             <p className="text-gray-600 text-lg mb-12 max-w-3xl">
-              Sometimes standard sizes don't meet your requirements. Our team can quote custom pallets built to the dimensions you need.
+              Sometimes standard sizes don't meet your requirements. We can quote custom pallets built to the dimensions you need.
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
@@ -768,7 +768,7 @@ export default function SizesPage() {
             >
               <h3 className="text-3xl font-bold mb-4">Need Custom Pallets?</h3>
               <p className="text-xl mb-6 opacity-90">
-                Send your specifications and we will pass them to our team, who can quote on your requirements
+                Send your specifications and we will quote on your requirements
               </p>
               <Link href="/products/custom-pallets" className="inline-block px-8 py-4 bg-white text-primary-600 font-bold rounded-lg hover:bg-gray-100 transition-colors">
                 Request Custom Quote
@@ -923,7 +923,7 @@ export default function SizesPage() {
                 {[
                   {
                     mistake: 'Confusing Length and Width',
-                    solution: 'Always use the stringer direction as length. When in doubt, ask your supplier.',
+                    solution: 'Always use the stringer direction as length. When in doubt, ask us.',
                   },
                   {
                     mistake: 'Not Accounting for Packaging',
@@ -992,7 +992,7 @@ export default function SizesPage() {
                     { size: 'New or Used', notes: 'Used and recycled pallets are usually the lower-cost route where they suit the load.' },
                     { size: 'Construction', notes: 'Block pallets, heavier boards and double decks use more material.' },
                     { size: 'Custom Work', notes: 'Non-standard sizes generally cost more than stock sizes.' },
-                    { size: 'Quantity and Location', notes: 'Order size and distance from the supplier both play a part.' },
+                    { size: 'Quantity and Location', notes: 'Order size and distance from us both play a part.' },
                   ].map((item, idx) => (
                     <div key={idx} className="border-b border-gray-200 last:border-0 pb-4 last:pb-0">
                       <div className="font-bold text-gray-800 mb-2">{item.size}</div>
@@ -1174,7 +1174,7 @@ export default function SizesPage() {
                 {
                   icon: '⚖️',
                   title: 'Weight Capacity',
-                  tip: 'Calculate total load weight including product and packaging, and stay under the capacity your supplier gives you.',
+                  tip: 'Calculate total load weight including product and packaging, and stay under the capacity we give you.',
                 },
                 {
                   icon: '🌍',
@@ -1260,7 +1260,7 @@ export default function SizesPage() {
                 },
                 {
                   question: 'Are plastic pallets available in the same sizes as wood pallets?',
-                  answer: 'Plastic pallets are widely made in common sizes such as 48" × 40". The range is narrower than wood because each size needs its own mold, so ask our team what they can quote.',
+                  answer: 'Plastic pallets are widely made in common sizes such as 48" × 40". The range is narrower than wood because each size needs its own mold, so ask us what we can quote.',
                 },
                 {
                   question: 'How do I know if my warehouse racks fit standard pallets?',
@@ -1276,7 +1276,7 @@ export default function SizesPage() {
                 },
                 {
                   question: 'How long does it take to get custom-sized pallets?',
-                  answer: 'Lead times depend on your location and order, specification and quantity. Include your timeline in your quote request and our team follows up.',
+                  answer: 'Lead times depend on your location and order, specification and quantity. Include your timeline in your quote request and we follow up.',
                 },
                 {
                   question: 'What\'s the smallest pallet size available?',
@@ -1315,7 +1315,7 @@ export default function SizesPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6">Still Not Sure Which Size is Right?</h2>
               <p className="text-xl md:text-2xl mb-8 opacity-90">
-                Send a free, no-obligation quote request with your dimensions and load details, and our team follows up.
+                Send a free, no-obligation quote request with your dimensions and load details, and we follow up.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link href="/contact" className="px-10 py-4 bg-white text-primary-600 rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">

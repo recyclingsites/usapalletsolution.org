@@ -36,9 +36,9 @@ export default function CustomPalletsPage() {
               specific materials, or particular features for your load and handling equipment.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed">
-              Send your requirements in a free, no-obligation quote request. We pass it to our team in our
-              network, and those that build to order can review your specifications. Availability depends on partner
-              suppliers, and pricing is by quote.
+              Send your requirements in a free, no-obligation quote request. We build to order and
+              review your specifications. Availability depends on current inventory and your location,
+              and pricing is by quote.
             </p>
           </motion.div>
 
@@ -86,10 +86,10 @@ export default function CustomPalletsPage() {
             <div className="space-y-6">
               {[
                 { step: '01', title: 'Request', description: 'You send your dimensions, load, and handling details through the quote form' },
-                { step: '02', title: 'Follow-Up', description: 'We pass your request to our team, and our team follows up' },
-                { step: '03', title: 'Design and Quote', description: 'The supplier works out the design with you and quotes it' },
-                { step: '04', title: 'Sample', description: 'Ask the supplier whether a sample is available for testing' },
-                { step: '05', title: 'Production and Delivery', description: 'The supplier builds your order and arranges delivery with you' },
+                { step: '02', title: 'Follow-Up', description: 'We review your request and follow up' },
+                { step: '03', title: 'Design and Quote', description: 'We work out the design with you and quote it' },
+                { step: '04', title: 'Sample', description: 'Ask us whether a sample is available for testing' },
+                { step: '05', title: 'Production and Delivery', description: 'We build your order and arrange delivery with you' },
               ].map((process, index) => (
                 <motion.div key={index} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }} className="flex gap-6 items-start bg-dark-800 p-6 rounded-xl border border-secondary-500/20">

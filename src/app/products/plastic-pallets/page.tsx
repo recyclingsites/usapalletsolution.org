@@ -36,8 +36,8 @@ export default function PlasticPalletsPage() {
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
               Plastic pallets suit wet, washdown, and reusable closed-loop environments. They resist moisture,
               are easy to clean, and keep consistent dimensions. They usually cost more up front than wood, and
-              their suitability for your product is something to confirm with the supplier. Availability depends
-              on our team, and pricing is by quote.
+              their suitability for your product is something to confirm with us. Availability depends
+              on current inventory and your location, and pricing is by quote.
             </p>
           </motion.div>
 

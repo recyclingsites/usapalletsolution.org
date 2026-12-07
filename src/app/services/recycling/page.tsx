@@ -8,7 +8,7 @@ export default function RecyclingPage() {
   const faqItems = [
     {
       question: 'What happens to pallets sent for recycling?',
-      answer: 'It depends on our team. Reusable pallets are commonly repaired, components are salvaged, and wood that cannot be reused is commonly ground into mulch or biomass fuel.',
+      answer: 'It depends on the pallets. Reusable pallets are commonly repaired, components are salvaged, and wood that cannot be reused is commonly ground into mulch or biomass fuel.',
     },
     {
       question: 'What should I include in a recycling request?',
@@ -16,15 +16,15 @@ export default function RecyclingPage() {
     },
     {
       question: 'Can I arrange repeat pallet pickups?',
-      answer: 'Mention it in your request. Our team can tell you whether repeat pickups are possible at your location.',
+      answer: 'Mention it in your request. We can tell you whether repeat pickups are possible at your location.',
     },
     {
       question: 'Can I send a request for mixed sizes and conditions?',
-      answer: 'Yes. Describe the mix in your request. Whether our team can take the whole lot depends on the supplier.',
+      answer: 'Yes. Describe the mix in your request. Whether we can take the whole lot depends on its condition.',
     },
     {
       question: 'Can I buy heat-treated pallets for export?',
-      answer: 'You can request pallets with the ISPM 15 IPPC mark on the pallet selling page. Check current regulations for your destination and confirm the marking with our team.',
+      answer: 'You can request pallets with the ISPM 15 IPPC mark on the pallet selling page. Check current regulations for your destination and confirm the marking with us.',
     },
   ]
 
@@ -54,7 +54,7 @@ export default function RecyclingPage() {
               <span className="text-gray-700">Pallet Recycling</span>
             </nav>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Pallet Recycling and Reuse</h1>
-            <p className="text-xl text-gray-700 max-w-3xl">Send a recycling request and we pass it to our team. Requests are welcome from across the US; availability depends on our team.</p>
+            <p className="text-xl text-gray-700 max-w-3xl">Send a recycling request and we will quote it. Requests are welcome from across the US; availability depends on current inventory and your location.</p>
           </motion.div>
         </div>
       </section>
@@ -74,7 +74,7 @@ export default function RecyclingPage() {
                 What happens to a pallet depends on its condition. Pallets in good condition can be inspected and resold. Pallets with minor damage can be repaired. Those beyond economical repair can be dismantled so usable boards and blocks go into other repairs. Wood that cannot be reused can be ground into products such as mulch, animal bedding or biomass fuel.
               </p>
               <p className="mb-6 leading-relaxed">
-                Many businesses look at pallet recycling as part of their wider waste plans. If you have particular goals or need particular paperwork, say so in your request and ask our team what it can provide.
+                Many businesses look at pallet recycling as part of their wider waste plans. If you have particular goals or need particular paperwork, say so in your request and ask us what we can provide.
               </p>
             </div>
           </motion.div>
@@ -102,15 +102,15 @@ export default function RecyclingPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-16">
             <h2 className="text-4xl font-bold mb-4 text-center text-primary-600">How Pallet Recycling Typically Works</h2>
             <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
-              These are the usual stages at a pallet recycler. The exact process depends on our team that handles your request.
+              These are the usual stages at a pallet recycler. The exact process depends on your pallets and location.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
                 {
                   step: 'Collection & Transport',
-                  description: 'Our team can arrange pickup from your site where it is available.',
+                  description: 'We can arrange pickup from your site where it is available.',
                   icon: '🚚',
-                  details: ['Timing agreed with the supplier', 'One-off or repeat', 'Depends on location', 'Stacked pallets load more easily']
+                  details: ['Timing agreed with you', 'One-off or repeat', 'Depends on location', 'Stacked pallets load more easily']
                 },
                 {
                   step: 'Inspection & Grading',
@@ -146,7 +146,7 @@ export default function RecyclingPage() {
                   step: 'Resale & Distribution',
                   description: 'Refurbished pallets are made available for resale, often as a lower cost option than new.',
                   icon: '🏪',
-                  details: ['Graded for resale', 'Sold by the supplier', 'Available by quote', 'Pallet stays in use']
+                  details: ['Graded for resale', 'Sold by us', 'Available by quote', 'Pallet stays in use']
                 },
               ].map((step, index) => (
                 <motion.div
@@ -260,7 +260,7 @@ export default function RecyclingPage() {
                 features: [
                   'Send a single request',
                   'Describe the pallets and quantity',
-                  'Pickup agreed with the supplier',
+                  'Pickup agreed with you',
                   'Pricing by quote',
                   'No obligation to proceed'
                 ]
@@ -271,7 +271,7 @@ export default function RecyclingPage() {
                 features: [
                   'Mention it in your request',
                   'Share your expected quantities',
-                  'Schedule agreed with the supplier',
+                  'Schedule agreed with you',
                   'Pricing by quote',
                   'Depends on your location'
                 ]
@@ -282,9 +282,9 @@ export default function RecyclingPage() {
                 features: [
                   'List each location in your request',
                   'Availability varies by site',
-                  'May involve more than one supplier',
+                  'May involve more than one yard',
                   'Pricing by quote',
-                  'Depends on our team'
+                  'Depends on your location'
                 ]
               },
             ].map((program, index) => (
@@ -378,11 +378,11 @@ export default function RecyclingPage() {
             {[
               {
                 question: 'What types of pallets can be recycled?',
-                answer: 'You can send a request for wooden pallets (hardwood and softwood), plastic pallets, metal pallets and mixed lots, in standard sizes like GMA 48x40 or custom sizes. What our team can accept depends on the supplier.'
+                answer: 'You can send a request for wooden pallets (hardwood and softwood), plastic pallets, metal pallets and mixed lots, in standard sizes like GMA 48x40 or custom sizes. What we can accept depends on the load.'
               },
               {
                 question: 'Is there a minimum quantity for recycling pickup?',
-                answer: 'USA Pallet Solution sets no minimum for a request. Our team may have their own minimums, and small quantities can be harder to arrange because of transport costs.'
+                answer: 'There is no minimum for a request, but small quantities can be harder to arrange because of transport costs.'
               },
               {
                 question: 'Is there a charge for recycling pickup?',
@@ -390,15 +390,15 @@ export default function RecyclingPage() {
               },
               {
                 question: 'How do I prepare pallets for recycling pickup?',
-                answer: 'Stack pallets safely in an accessible location where a truck can load them, with similar sizes together, and keep the area clear of obstacles. Our team can tell you about anything else it needs.'
+                answer: 'Stack pallets safely in an accessible location where a truck can load them, with similar sizes together, and keep the area clear of obstacles. We can tell you about anything else we need.'
               },
               {
                 question: 'What happens to pallets after pickup?',
-                answer: 'It depends on our team. Pallets in good condition are commonly resold, repairable pallets refurbished and damaged pallets dismantled for parts. Remaining wood is commonly ground into products such as mulch or biomass fuel.'
+                answer: 'It depends on the pallets. Pallets in good condition are commonly resold, repairable pallets refurbished and damaged pallets dismantled for parts. Remaining wood is commonly ground into products such as mulch or biomass fuel.'
               },
               {
                 question: 'Can I get documentation for my records?',
-                answer: 'Ask our team that follows up. Any paperwork is provided by that supplier, so check what it can offer before you proceed.'
+                answer: 'Ask us when we follow up. Check what paperwork we can provide before you proceed.'
               },
               {
                 question: 'Can I purchase recycled pallets?',
@@ -406,7 +406,7 @@ export default function RecyclingPage() {
               },
               {
                 question: 'When can a recycling pickup happen?',
-                answer: 'Pickup timing is agreed with our team and depends on your location, the quantity and its schedule.'
+                answer: 'Pickup timing is agreed with you and depends on your location, the quantity and our schedule.'
               },
             ].map((faq, index) => (
               <motion.div
@@ -463,7 +463,7 @@ export default function RecyclingPage() {
           >
             <h2 className="text-4xl font-bold mb-6 text-white">Ready to Start Recycling?</h2>
             <p className="text-xl text-white/90 mb-8">
-              Send a free, no-obligation quote request and we will pass it to our team.
+              Send a free, no-obligation quote request and we will quote it.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

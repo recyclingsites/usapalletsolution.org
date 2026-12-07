@@ -20,7 +20,7 @@ export default function LocationsPage() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-600">Pallet Quotes Across the United States</h1>
             <p className="text-xl md:text-2xl text-gray-700 mb-8 max-w-4xl">
-              Send a free, no-obligation pallet quote request from wherever you operate. Requests from across the US go to our team; availability depends on our team.
+              Send a free, no-obligation pallet quote request from wherever you operate. We take requests from across the US; availability depends on current inventory and your location.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="#state-selector" className="px-8 py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">
@@ -53,8 +53,8 @@ export default function LocationsPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
               {[
                 { title: 'Send a Request', label: 'Tell us what you need and where you are', icon: '📝' },
-                { title: 'We Pass It On', label: 'Your request goes to our team', icon: '📨' },
-                { title: 'A Supplier Follows Up', label: 'Our team follows up with a quote if available', icon: '🤝' },
+                { title: 'We Review It', label: 'We check what we can do for your location', icon: '📨' },
+                { title: 'We Follow Up', label: 'We follow up with a quote if available', icon: '🤝' },
               ].map((step, index) => (
                 <motion.div
                   key={index}
@@ -77,7 +77,7 @@ export default function LocationsPage() {
               viewport={{ once: true }}
               className="bg-gradient-to-r from-primary-500 to-secondary-500 p-8 rounded-2xl text-white text-center"
             >
-              <h3 className="text-2xl font-bold mb-4">Availability Depends on Our Team</h3>
+              <h3 className="text-2xl font-bold mb-4">Availability Depends on Your Location</h3>
               <p className="text-lg opacity-90">
                 What is possible varies by location, product and quantity. Pricing and delivery details come from USA Pallet Solution by quote.
               </p>
@@ -208,7 +208,7 @@ export default function LocationsPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Get a Quote for Your Location</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Send a free, no-obligation quote request and we pass it to our team. Availability depends on current inventory and your location.
+                Send a free, no-obligation quote request and we will quote it. Availability depends on current inventory and your location.
               </p>
             </motion.div>
             <ContactForm productType="Location Inquiry" />
@@ -294,7 +294,7 @@ export default function LocationsPage() {
                     <span className="text-primary-500 mr-3 mt-1">✓</span>
                     <div>
                       <div className="font-semibold text-gray-800">Available Requests</div>
-                      <div className="text-sm text-gray-600">What you can ask our team for</div>
+                      <div className="text-sm text-gray-600">What you can ask us for</div>
                     </div>
                   </li>
                   <li className="flex items-start">
@@ -346,7 +346,7 @@ export default function LocationsPage() {
                 },
                 {
                   title: 'Freight Distance',
-                  description: 'Pallets are bulky for what they weigh, so distance matters. Giving your exact location helps our team work out what is practical.',
+                  description: 'Pallets are bulky for what they weigh, so distance matters. Giving your exact location helps us work out what is practical.',
                   icon: '🚚',
                 },
                 {
@@ -410,7 +410,7 @@ export default function LocationsPage() {
                 {
                   title: 'Smaller Cities',
                   color: 'secondary',
-                  intro: 'In smaller cities, a request may go to our team some distance away, so planning ahead helps.',
+                  intro: 'In smaller cities, the nearest yard may be some distance away, so planning ahead helps.',
                   items: [
                     { name: 'Lead Time', detail: 'Tell us when you need pallets' },
                     { name: 'Quantity', detail: 'Larger loads can change what is practical' },
@@ -421,7 +421,7 @@ export default function LocationsPage() {
                 {
                   title: 'Rural Areas',
                   color: 'primary',
-                  intro: 'Rural and remote sites are welcome to send a request, though options depend on our team and freight distance.',
+                  intro: 'Rural and remote sites are welcome to send a request, though options depend on your location and freight distance.',
                   items: [
                     { name: 'Exact Location', detail: 'Give the nearest town and highway' },
                     { name: 'Site Access', detail: 'Note road conditions and unloading equipment' },
@@ -432,7 +432,7 @@ export default function LocationsPage() {
                 {
                   title: 'Alaska & Hawaii',
                   color: 'secondary',
-                  intro: 'Requests from Alaska and Hawaii are welcome. Ocean or air freight usually plays a part, so availability depends on our team.',
+                  intro: 'Requests from Alaska and Hawaii are welcome. Ocean or air freight usually plays a part, so availability depends on your location.',
                   items: [
                     { name: 'Freight Mode', detail: 'Goods usually move by ship or air' },
                     { name: 'Climate', detail: 'Mention cold, humid or salty conditions' },
@@ -482,7 +482,7 @@ export default function LocationsPage() {
                 Can&apos;t Find Your Specific Location?
               </h2>
               <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-                If your city or town isn&apos;t listed, you can still send a request. Tell us where you are and we pass it to our team. Availability depends on current inventory and your location.
+                If your city or town isn&apos;t listed, you can still send a request. Tell us where you are and we will quote it. Availability depends on current inventory and your location.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link
@@ -508,7 +508,7 @@ export default function LocationsPage() {
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to Send Your Request?</h2>
               <p className="text-xl md:text-2xl mb-8 opacity-90">
-                Find your state and send a free, no-obligation quote request. Our team follows up.
+                Find your state and send a free, no-obligation quote request. We follow up.
               </p>
               <a href="#state-selector" className="inline-block px-10 py-4 bg-white text-primary-600 rounded-xl font-bold text-lg transition-all transform hover:scale-105 soft-shadow-hover">
                 Select Your State

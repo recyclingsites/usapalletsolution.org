@@ -43,7 +43,7 @@ export default function MetalPalletsPage() {
             <h2 className="text-4xl font-bold mb-8 text-secondary-400">Advantages</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
-                { title: 'High Load Capacity', description: 'Suited to heavier loads; confirm the rating with the supplier', icon: '💪' },
+                { title: 'High Load Capacity', description: 'Suited to heavier loads; confirm the rating with us', icon: '💪' },
                 { title: 'Fire Resistant', description: 'Metal does not burn, which helps in high-temperature areas', icon: '🔥' },
                 { title: 'Long Service Life', description: 'Stands up to repeated use in reusable systems', icon: '⏳' },
                 { title: 'Pest Proof', description: 'Not affected by pests or rot', icon: '🛡️' },
